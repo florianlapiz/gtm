@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Unser Gespräch vom 03.12.2026 · Steinlen</title>
+<link rel="icon" href="steinlen-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600;700;800&family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#25282B;--ink-2:#1B1D20;--muted:rgba(37,40,43,.72);--line:rgba(37,40,43,.14);--red:#E30613;--red-t:#C8050F;--red-l:#FF4A3D;--soft:#F4F5F6}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Roboto,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Open Sans",sans-serif;margin:0;letter-spacing:-.015em;text-wrap:balance}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;max-width:1080px;margin:0 auto;padding:18px max(5vw,16px)}
+.head img{height:56px;display:block}
+.head span{font-size:14px;color:var(--muted);text-align:right}
+.head b{color:var(--ink);font-weight:600}
+.bar{height:10px;background:var(--red)}
+
+/* Passwort */
+.gate{background:var(--ink);min-height:calc(100dvh - 102px);display:grid;place-items:center;padding:40px 16px}
+.box{width:min(440px,100%);background:var(--ink-2);color:#fff;border:1px solid rgba(227,6,19,.5);border-radius:7px;padding:28px;display:grid;gap:14px;position:relative;overflow:hidden}
+.box::after{content:"";position:absolute;right:14px;top:14px;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle,rgba(255,236,200,.62) 0%,rgba(255,226,180,.34) 46%,rgba(255,214,160,.10) 64%,transparent 72%);pointer-events:none}
+.box>*{position:relative;z-index:1}
+.box h1{font-size:23px;font-weight:800;padding-right:112px}
+.box p{margin:0;color:rgba(255,255,255,.72);font-size:15px;padding-right:112px}
+.bat{position:absolute!important;right:14px;top:14px;width:104px;height:104px;display:grid;place-items:center;z-index:2;pointer-events:none}
+.bat svg{width:60px;fill:var(--ink-2)}
+label{font-size:14px;color:rgba(255,255,255,.72)}
+input{-webkit-appearance:none;appearance:none;display:block;width:100%;font:16px Roboto,sans-serif;min-height:46px;padding:10px 14px;border-radius:5px;border:1px solid rgba(255,255,255,.2);background:#141618;color:#fff}
+input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+input[aria-invalid=true]{border-color:var(--red-l)}
+button{font:700 15px "Open Sans",sans-serif;min-height:46px;border:0;border-radius:5px;background:#EF261C;color:#fff;cursor:pointer;box-shadow:0 2px 6px 1px rgba(0,0,0,.2)}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+button[disabled]{opacity:.7;cursor:progress}
+.err{min-height:1.4em;font-size:14px;color:var(--red-l);margin:0}
+.prog{height:6px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden;display:none}
+.prog i{display:block;height:100%;width:0;background:var(--red);transition:width .2s}
+.box.busy .prog{display:block}
+.note{font-size:13px;color:rgba(255,255,255,.5)}
+
+/* Inhalt */
+main{display:none;max-width:1080px;margin:0 auto;padding:36px max(5vw,16px) 72px}
+body.open main{display:block}
+body.open .gate{display:none}
+.intro{display:grid;gap:8px;margin-bottom:22px}
+.intro h1{font-size:clamp(28px,4.4vw,40px);font-weight:800;line-height:1.1}
+.intro p{margin:0;color:var(--muted);max-width:62ch}
+.player{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+@media(max-width:860px){.player{grid-template-columns:1fr}}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:7px;display:block;border-bottom:4px solid var(--red)}
+.chap{border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.chap h2{font:700 13px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.12em;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--soft)}
+.chap ol{list-style:none;margin:0;padding:0}
+.chap button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:58px 1fr;gap:8px;width:100%;padding:10px 16px;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}
+.chap li:last-child button{border-bottom:0}
+.chap button:hover{background:var(--soft)}
+.chap button:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
+.chap button.on{background:var(--soft);box-shadow:inset 4px 0 0 var(--red)}
+.chap time{font:700 14px "Roboto Condensed",sans-serif;color:var(--red-t);font-variant-numeric:tabular-nums}
+.foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--muted)}
+.foot b{color:var(--ink);font-weight:600}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+</style>
+</head>
+<body>
+<header class="head">
+  <img src="steinlen-logo.svg" alt="Steinlen Elektrische Antriebstechnik" width="124" height="56">
+  <span>Für <b>Jonas Leffers</b><br>von <b>FL Digital</b> · Florian Lapiz</span>
+</header>
+<div class="bar" aria-hidden="true"></div>
+
+<section class="gate">
+  <form class="box" id="gate" novalidate>
+    <span class="bat" aria-hidden="true"><svg viewBox="0 0 100 60"><path d="M50 34 C47 26 41 22 33 22 C37 27 38 32 35 37 C27 31 15 31 2 40 C12 41 19 46 21 54 C29 49 38 50 43 58 C45 52 47 49 50 48 C53 49 55 52 57 58 C62 50 71 49 79 54 C81 46 88 41 98 40 C85 31 73 31 65 37 C62 32 63 27 67 22 C59 22 53 26 50 34 Z M46 28 L44 18 L49 25 Z M54 28 L56 18 L51 25 Z"/></svg></span>
+    <h1>Unser Gespräch vom 3. Dezember</h1>
+    <p>Das Passwort steht in meiner Mail an dich.</p>
+    <label for="pw">Passwort</label>
+    <input id="pw" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="err">
+    <div class="prog" aria-hidden="true"><i id="bar"></i></div>
+    <p class="err" id="err" role="alert"></p>
+    <button type="submit" id="go">Gespräch öffnen</button>
+    <span class="note">Das Video ist rund 90 MB groß. Im Büro-WLAN dauert das Laden ein paar Sekunden.</span>
+  </form>
+</section>
+
+<main>
+  <div class="intro">
+    <h1>Unser Gespräch vom 3. Dezember.</h1>
+    <p>Wie versprochen, zum Nachschauen. Rechts springst du direkt zu den einzelnen Themen.</p>
+  </div>
+  <div class="player">
+    <video id="v" controls playsinline preload="metadata"></video>
+    <nav class="chap" aria-label="Themen im Gespräch">
+      <h2>Themen</h2>
+      <ol id="chapters">
+        <li><button type="button" data-t="38"><time>0:38</time><span>Ausschreibungen auf der Probeseite</span></button></li>
+        <li><button type="button" data-t="192"><time>3:12</time><span>Wie das Radar sucht</span></button></li>
+        <li><button type="button" data-t="556"><time>9:16</time><span>Setup, Betreuung, Pilot</span></button></li>
+        <li><button type="button" data-t="701"><time>11:41</time><span>Vergabeportal und Ansprechpartner</span></button></li>
+        <li><button type="button" data-t="873"><time>14:33</time><span>AMS und Bestandskunden</span></button></li>
+        <li><button type="button" data-t="1124"><time>18:44</time><span>Zwei Kanäle, Ansprache</span></button></li>
+        <li><button type="button" data-t="1363"><time>22:43</time><span>Neue Vertriebsaufstellung</span></button></li>
+        <li><button type="button" data-t="1444"><time>24:04</time><span>Start im März</span></button></li>
+      </ol>
+    </nav>
+  </div>
+  <footer class="foot"><b>Florian Lapiz · FL Digital</b><span>florian@florianlapiz.de</span><span>florianlapiz.de</span></footer>
+</main>
+
+<script>
+{
+  const form = document.getElementById('gate'), pw = document.getElementById('pw'), err = document.getElementById('err'),
+        go = document.getElementById('go'), bar = document.getElementById('bar'), v = document.getElementById('v');
+  let data = null;
+  pw.focus();
+  async function load() {
+    if (data) return data;
+    const res = await fetch('video.bin');
+    if (!res.ok) throw new Error('net');
+    const total = +res.headers.get('content-length') || 89758165, reader = res.body.getReader(), buf = new Uint8Array(total);
+    let got = 0;
+    for (;;) { const {done, value} = await reader.read(); if (done) break; buf.set(value, got); got += value.length; bar.style.width = Math.min(100, got / total * 100) + '%'; }
+    return data = buf.subarray(0, got);
+  }
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const p = pw.value.trim().toLowerCase();
+    if (!p) { pw.setAttribute('aria-invalid', 'true'); err.textContent = 'Bitte gib das Passwort ein.'; return; }
+    go.disabled = true; form.classList.add('busy'); go.textContent = 'Lädt …'; err.textContent = '';
+    try {
+      const b = await load();
+      go.textContent = 'Entschlüsselt …';
+      const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(p), 'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey({name: 'PBKDF2', salt: b.slice(4, 20), iterations: 310000, hash: 'SHA-256'}, base, {name: 'AES-GCM', length: 256}, false, ['decrypt']);
+      const plain = await crypto.subtle.decrypt({name: 'AES-GCM', iv: b.slice(20, 32)}, key, b.subarray(32));
+      v.src = URL.createObjectURL(new Blob([plain], {type: 'video/mp4'}));
+      document.body.classList.add('open'); window.scrollTo(0, 0);
+    } catch (x) {
+      pw.setAttribute('aria-invalid', 'true');
+      err.textContent = x && x.message === 'net' ? 'Das Video konnte nicht geladen werden. Bitte lade die Seite neu.' : 'Das war es nicht. Kleiner Tipp: Er parkt in einer Höhle.';
+      pw.select();
+    } finally { go.disabled = false; form.classList.remove('busy'); go.textContent = 'Gespräch öffnen'; }
+  });
+  pw.addEventListener('input', () => { pw.removeAttribute('aria-invalid'); err.textContent = ''; });
+  const btns = [...document.querySelectorAll('#chapters button')];
+  btns.forEach(btn => btn.addEventListener('click', () => { v.currentTime = +btn.dataset.t; v.play(); }));
+  v.addEventListener('timeupdate', () => {
+    let cur = null; for (const btn of btns) if (v.currentTime >= +btn.dataset.t) cur = btn;
+    btns.forEach(btn => btn.classList.toggle('on', btn === cur));
+  });
+}
+</script>
+</body>
+</html>
