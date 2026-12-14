@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tietjen: 17 Futtermittelwerke mit Anlass</title>
+<meta name="claude:search" content="Eine Arbeitsseite mit Futtermittelwerken in Deutschland, Österreich und der Schweiz, die gerade bauen, umbauen oder eine Mühle ersetzen. Jede Karte zeigt Anlass mit Datum und Quelle, Ansprechperson und eine fertige Nachricht zum Kopieren. Dazu die Beschreibung eines wöchentlichen Systems aus Finden, Ansprechen, Nachfassen und Termin übergeben. Gestaltet in Navy und Cyan, ähnlich einem Vertriebsbriefing.">
+<style>
+/* Look and Feel von tietjen-original.com: Navy #153252, Cyan #32C1D0, Grau #F1F1F1, Noto Sans, eckige Kanten. Absender FL Digital. */
+:root {
+  --navy: #153252; --paper: #FFFFFF; --sand: #F1F1F1; --text: #153252; --muted: #4E647D;
+  --line: rgba(21,50,82,0.14); --cream: #FFFFFF; --cream-muted: rgba(255,255,255,0.78); --cream-line: rgba(255,255,255,0.18);
+  --accent: #32C1D0; --accent-text: #0B6F7A; --accent-soft: #E7F7F9; --card: #FFFFFF; --panel: #F1F1F1;
+  --sans: "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --mono: "Noto Sans Mono", ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent-text); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+.inner { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.muted { color: var(--muted); }
+.lbl { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+h1, h2, h3 { font-family: var(--sans); text-wrap: balance; margin: 0; }
+.hero { position: relative; background: var(--navy); color: var(--cream); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + clamp(32px, 6vw, 64px)); padding-bottom: clamp(30px, 5vw, 56px); }
+.hero::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: var(--accent); }
+.from { display: flex; align-items: center; gap: 12px; margin: 0 0 22px; font-size: 14px; color: var(--cream-muted); }
+.from img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.from b { color: var(--cream); }
+h1 { font-size: clamp(30px, 4.8vw, 52px); line-height: 1.15; font-weight: 400; letter-spacing: -0.02em; max-width: 17em; }
+h1 em { font-style: normal; color: var(--accent); }
+.lead { margin: 18px 0 0; max-width: 46em; font-size: clamp(17px, 1.8vw, 19px); line-height: 1.55; color: var(--cream-muted); }
+.lead b { color: var(--cream); font-weight: 600; }
+.kpis { margin-top: clamp(24px, 4vw, 36px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.kpi { min-width: 0; border: 1px solid var(--cream-line); border-left: 4px solid var(--accent); padding: 14px 16px; }
+.kpi b { display: block; font-size: clamp(26px, 3.2vw, 36px); line-height: 1.05; font-variant-numeric: tabular-nums; color: var(--cream); }
+.kpi span { display: block; margin-top: 6px; font-size: 13.5px; color: var(--cream-muted); }
+.btn { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 20px; border-radius: 0; background: var(--accent); color: var(--navy); font-weight: 400; font-size: 17px; text-decoration: none; }
+.btn:hover { filter: brightness(1.06); }
+.hero-cta { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.hero-cta small { color: var(--cream-muted); font-size: 14px; }
+.sec { padding-block: clamp(44px, 7vw, 80px); }
+.sec.sand { background: var(--sand); }
+h2 { font-size: clamp(25px, 3.3vw, 36px); line-height: 1.15; font-weight: 400; letter-spacing: -0.015em; }
+.intro { margin: 12px 0 0; max-width: 48em; color: var(--muted); }
+.system { margin-top: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); background: var(--card); }
+.system article { min-width: 0; padding: 22px 20px; border-right: 1px solid var(--line); position: relative; }
+.system article:last-child { border-right: 0; }
+.system .s { display: inline-block; font-size: 13px; font-weight: 700; color: var(--navy); background: var(--accent); padding: 3px 9px; }
+.system h3 { font-size: 20px; margin: 12px 0 8px; }
+.system p { margin: 0; color: var(--muted); font-size: 15px; }
+.takt { margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.takt div { min-width: 0; background: var(--navy); color: var(--cream); padding: 16px 18px; }
+.takt b { display: block; font-size: 22px; }
+.takt span { font-size: 14px; color: var(--cream-muted); }
+.vg { margin-top: 28px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 16px; }
+.vg > div { min-width: 0; padding: clamp(18px, 2.6vw, 26px); }
+.vg .roh { background: var(--panel); }
+.vg .fertig { background: var(--card); border: 2px solid var(--navy); }
+.vg h3 { font-size: 20px; margin-bottom: 10px; }
+.vz { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.vz .lbl { margin: 0; }
+.roh .vz span:last-child { font-family: var(--mono); font-size: 13.5px; overflow-wrap: anywhere; }
+.leer { font-family: var(--mono); font-size: 13px; color: var(--muted); text-decoration: line-through; }
+.vz.hl { background: var(--accent-soft); border-left: 3px solid var(--accent); padding-left: 10px; margin-left: -13px; }
+.vz.hl span:last-child { font-weight: 600; }
+.fazit { margin: 12px 0 0; font-size: 14.5px; color: var(--muted); }
+.fertig .fazit { color: var(--text); }
+.einwand { margin-top: 28px; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr); gap: 24px; border-top: 3px solid var(--navy); padding-top: 22px; }
+.einwand h3 { font-size: clamp(22px, 2.6vw, 28px); }
+.einwand p { margin: 0 0 12px; max-width: 44em; }
+.tab { margin-top: 24px; overflow-x: auto; border: 1px solid var(--line); background: var(--card); }
+.tab table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14.5px; }
+.tab th, .tab td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tab th { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: var(--sand); }
+.tab tr:last-child td { border-bottom: 0; }
+.tab td span { display: block; color: var(--muted); font-size: 13px; }
+.tab td a { color: var(--text); text-decoration: none; }
+.tab td a:hover { color: var(--accent-text); }
+.nr { font-weight: 700; color: var(--accent-text); }
+.dat { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.karten { margin-top: 28px; display: grid; gap: 18px; }
+.karte { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--navy); padding: clamp(18px, 2.6vw, 28px); scroll-margin-top: 16px; }
+.k-kopf { display: flex; gap: 14px; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px; }
+.k-kopf h3 { font-size: clamp(19px, 2.2vw, 23px); }
+.k-kopf p { margin: 2px 0 0; font-size: 14px; }
+.k-nr { font-weight: 700; font-size: 15px; color: var(--navy); background: var(--accent); padding: 2px 8px; }
+.k-raster { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 20px; }
+.k-links { min-width: 0; display: grid; gap: 14px; align-content: start; }
+.anlass { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 14px 16px; }
+.anlass .lbl { color: var(--accent-text); }
+.a-text { margin: 0; font-weight: 600; }
+.warum { margin: 8px 0; color: var(--muted); font-size: 15px; }
+.mini p { margin: 0; }
+.mini ul { margin: 0; padding: 0; list-style: none; font-size: 14.5px; }
+.mini li + li { margin-top: 6px; }
+.mini time { font-size: 13px; font-weight: 600; color: var(--muted); margin-right: 4px; }
+.name { font-weight: 700; font-size: 18px; }
+.kd { margin: 6px 0 0; font-size: 15px; overflow-wrap: anywhere; }
+.kd .lbl { display: inline-block; width: 5.5em; margin: 0; }
+.hinweis { margin-top: 8px !important; font-size: 13.5px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 10px; }
+.nachricht { min-width: 0; background: var(--panel); padding: 16px 18px; }
+.n-kopf { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.n-kopf .lbl { margin: 0; }
+.kopie { font: inherit; font-size: 13.5px; font-weight: 700; height: 34px; padding: 0 12px; border-radius: 0; border: 1px solid var(--navy); background: var(--card); color: var(--navy); cursor: pointer; }
+.kopie.ok { background: var(--accent); border-color: var(--accent); }
+.betreff { margin: 10px 0 8px; font-size: 14.5px; font-weight: 600; }
+.betreff span { font-weight: 400; font-size: 12px; text-transform: uppercase; color: var(--muted); }
+.nachricht pre { margin: 0; white-space: pre-wrap; font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.schritte { margin-top: 26px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.schritte article { min-width: 0; border-top: 3px solid var(--navy); padding-top: 14px; }
+.schritte h3 { font-size: 20px; margin: 4px 0 8px; }
+.schritte p { margin: 0; color: var(--muted); }
+.schluss { margin-top: 34px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px; align-items: start; }
+.schluss .aus p { margin: 0; color: var(--muted); font-size: 15px; }
+.cta { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; background: var(--navy); color: var(--cream); padding: 22px; border-left: 6px solid var(--accent); }
+.cta img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.cta h3 { font-size: 21px; color: var(--cream); margin-bottom: 6px; }
+.cta p { margin: 0 0 14px; color: var(--cream-muted); }
+.fuss { padding-block: 26px; font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--line); }
+@media (max-width: 860px) {
+  .system { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .system article:nth-child(2) { border-right: 0; }
+  .system article:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .k-raster, .vg, .einwand, .schluss { grid-template-columns: minmax(0, 1fr); }
+  .schritte, .takt { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .kpis, .system { grid-template-columns: minmax(0, 1fr); }
+  .system article { border-right: 0; border-bottom: 1px solid var(--line); }
+  .vz { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600;700&family=Noto+Sans+Mono:wght@400&display=swap">
+</head><body>
+
+<section class="hero"><div class="inner">
+  <p class="from"><img src="data:image/webp;base64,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" alt="Florian Lapiz"><span><b>Florian Lapiz</b>, FL Digital · für Eike Diekmann, Tietjen Verfahrenstechnik · Stand 14.12.2026</span></p>
+  <h1>Jede Woche die Werke, die gerade <em>in ihre Vermahlung investieren.</em></h1>
+  <p class="lead">Ein System, das für Tietjen Futtermittelwerke in Deutschland, Österreich und der Schweiz findet, sobald dort gebaut, umgebaut oder eine Mühle ersetzt wird. Es spricht die Werkleitung an, fasst nach und übergibt eurem Vertrieb den Termin. <b>Die 17 Werke unten sind eine Woche dieses Systems:</b> mit Anlass, Quelle, Ansprechperson und fertiger Nachricht in eurem Namen.</p>
+  <div class="kpis">
+    <div class="kpi"><b>17</b><span>Werke mit datiertem Anlass und Quelle, kein Anlass älter als 60 Tage</span></div>
+    <div class="kpi"><b>10 / 17</b><span>Ansprechpersonen auf Werk- oder Technikebene, 10 mit LinkedIn-Profil, 13 mit persönlicher Mailadresse</span></div>
+    <div class="kpi"><b>Fast nie</b><span>ausgeschrieben: Kein Anlass stammt aus einem Ausschreibungsportal</span></div>
+  </div>
+  <div class="hero-cta"><a class="btn" href="https://florianlapiz.de/diagnose" target="_blank" rel="noopener">20 Minuten: so läuft das jede Woche</a><small>Termin für Eike und Herrn Runde.</small></div>
+</div></section>
+
+<section class="sec"><div class="inner">
+  <p class="lbl">Das System</p>
+  <h2>Vier Schritte, jede Woche, bis zum Termin.</h2>
+  <p class="intro">Euer Vertrieb bekommt keine Adressliste zum Abtelefonieren. Er bekommt Gespräche mit Werken, bei denen gerade eine Entscheidung über Mahltechnik ansteht. Die Arbeit davor macht das System.</p>
+  <div class="system">
+    <article><span class="s">1 · Finden</span><h3>Anlässe statt Adressen</h3><p>Jede Woche Neubauten, Umbauten, Genehmigungsverfahren, Übernahmen und Schäden in Futtermittelwerken. Aus Amtsblättern, Lokalpresse und Fachpresse, mit Datum und Quelle.</p></article>
+    <article><span class="s">2 · Ansprechen</span><h3>Je Anlass eine Nachricht</h3><p>An Werkleitung, Technik oder Geschäftsführung, per E-Mail und LinkedIn, in Eikes Namen. Jede Nachricht nennt den Anlass und eine passende Tietjen-Referenz.</p></article>
+    <article><span class="s">3 · Nachfassen</span><h3>Dranbleiben ohne Aufwand</h3><p>Wer nicht antwortet, bekommt eine zweite und dritte Nachricht. Wer antwortet, wird binnen 15 Minuten angerufen.</p></article>
+    <article><span class="s">4 · Übergeben</span><h3>Termin im Kalender</h3><p>Euer Vertrieb bekommt den Termin mit Anlass, Ansprechperson und Gesprächsverlauf. Er führt nur noch das Fachgespräch.</p></article>
+  </div>
+  <div class="takt">
+    <div><b>Montag</b><span>neue Anlässe der Woche geprüft und bewertet</span></div>
+    <div><b>Dienstag bis Donnerstag</b><span>Ansprache und Nachfassen laufen</span></div>
+    <div><b>Freitag</b><span>Termine und Antworten an euren Vertrieb übergeben</span></div>
+  </div>
+</div></section>
+
+<section class="sec sand"><div class="inner">
+  <p class="lbl">Der Unterschied</p>
+  <h2>Dasselbe Werk, zweimal.</h2>
+  <p class="intro">Links steht, was eine Firmendatenbank zu Fixkraft liefert, unverändert übernommen. Rechts steht, was das System daraus macht (Karte 07). Den Datensatz links kann jeder kaufen. Den Grund für den Anruf nicht.</p>
+  <div class="vg">
+    <div class="roh"><h3>Aus der Datenbank</h3>
+      <div class="vz"><span class="lbl">Firma</span><span>Fixkraft-Futtermittel GmbH</span></div>
+      <div class="vz"><span class="lbl">Website</span><span>https://www.fixkraft.at</span></div>
+      <div class="vz"><span class="lbl">Land</span><span>Austria</span></div>
+      <div class="vz"><span class="lbl">Branche</span><span>food and beverage manufacturing</span></div>
+      <div class="vz"><span class="lbl">Beschreibung</span><span>Fixkraft Gesundes Tier - Gesunder Mensch Futtermittel</span></div>
+      <div class="vz"><span class="lbl">Anlass</span><span class="leer">fehlt</span></div>
+      <div class="vz"><span class="lbl">Ansprechperson</span><span class="leer">fehlt</span></div>
+      <div class="vz"><span class="lbl">Erster Satz</span><span class="leer">fehlt</span></div>
+      <p class="fazit">Ihr wisst, dass es das Werk gibt. Ihr wisst nicht, warum euer Vertrieb heute anrufen sollte, und nicht, bei wem.</p></div>
+    <div class="fertig"><h3>Aus dem System</h3>
+      <div class="vz"><span class="lbl">Werk</span><span>Fixkraft-Futtermittel GmbH · Enns, AT</span></div>
+      <div class="vz hl"><span class="lbl">Anlass · 14.11.2026</span><span>Ausbau für Ackerbohnen und Erbsen geplant</span></div>
+      <div class="vz"><span class="lbl">Warum jetzt</span><span>Hülsenfrüchte stellen andere Anforderungen an die Vermahlung als Soja. Für die Ausbaustufe ist eine eigene Aufbereitung zu klären.</span></div>
+      <div class="vz"><span class="lbl">Zweiter Anlass</span><span>Veredelungsanlage für Soja und Raps in Betrieb genommen.</span></div>
+      <div class="vz"><span class="lbl">Ansprechperson</span><span>Alexander König, Betriebsleiter</span></div>
+      <div class="vz"><span class="lbl">Erster Satz</span><span>Guten Tag Alexander König, gratuliere zur neuen Veredelungsanlage in Enns.</span></div>
+      <p class="fazit">Euer Vertrieb weiß, was dort gerade passiert, wer entscheidet und mit welchem Satz er anfängt. So ist jede der 17 Karten aufgebaut.</p></div>
+  </div>
+  <div class="einwand">
+    <div><p class="lbl">Die naheliegende Frage</p><h3>„Wir haben schon ein Leadtool und einen Ausschreibungsdienst.“</h3></div>
+    <div><p>Das stört nicht, es ergänzt sich. Ausschreibungsdienste finden, was ausgeschrieben wird. Private Futtermittelwerke schreiben eine neue Mühle fast nie aus, sie fragen zwei, drei Hersteller direkt an. Keiner der 17 Anlässe stammt aus einem Ausschreibungsportal.</p>
+    <p>Und eine Liste wie diese kann man selbst bauen. Das Problem ist die Woche danach: Die Anlässe veralten nach 60 Tagen, neue entstehen laufend. Dafür braucht es jemanden, der jede Woche Amtsblätter, Lokalpresse und Fachpresse liest, den Entscheider sucht, schreibt, nachfasst und anruft. Euer Vertrieb soll Mühlen verkaufen, nicht recherchieren.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="inner">
+  <p class="lbl">Eine Woche aus dem System</p>
+  <h2>17 Werke, nach Stärke sortiert</h2>
+  <p class="intro">Oben die Werke, bei denen gerade gebaut, umgebaut oder eine Mühle beschädigt wurde. Ein Klick auf den Namen springt zur Karte. Die Nachrichten sind in Eikes Namen geschrieben und können direkt kopiert werden.</p>
+  <div class="tab"><table><thead><tr><th>#</th><th>Werk</th><th>Datum</th><th>Anlass</th><th>Ansprechperson</th></tr></thead><tbody><tr><td class="nr">01</td><td><a href="#k-weibel"><b>Weibel &amp; Co. AG, Wydenmühle</b></a><span>Alberswil, CH</span></td><td class="dat">22.10.2026</td><td>Ersatzneubau der Mischfutterproduktion im Bau</td><td><b>Patrick Weibel</b><span>Geschäftsführer und Verwaltungsratspräsident</span></td></tr><tr><td class="nr">02</td><td><a href="#k-canina"><b>Canina pharma GmbH</b></a><span>Hamm, DE</span></td><td class="dat">06.11.2026</td><td>5,6 Mio. Euro Erweiterung, Misch- und Siebtechnik geplant</td><td><b>Tim Spanke</b><span>Geschäftsführer</span></td></tr><tr><td class="nr">03</td><td><a href="#k-petfoodco"><b>The Petfood Company GmbH</b></a><span>Bocholt, DE</span></td><td class="dat">02.12.2026</td><td>Anlagenänderung beantragt, Vorzerkleinerung frischer Rohware vorgesehen</td><td><b>Christoph Mümken</b><span>Technischer Leiter</span></td></tr><tr><td class="nr">04</td><td><a href="#k-sonac"><b>Sonac Mering GmbH</b></a><span>Mering, DE</span></td><td class="dat">20.11.2026</td><td>Neue Rohwarenannahme, Maschinen werden versetzt</td><td><b>Markus Bichlmaier</b><span>Werkleiter Mering</span></td></tr><tr><td class="nr">05</td><td><a href="#k-oschaetzchen"><b>Schweinemast Oschätzchen GmbH</b></a><span>Bad Liebenwerda, DE</span></td><td class="dat">20.11.2026</td><td>Brand durch Heißläufer in der Mühle</td><td><b>Alexander Osterhuber</b><span>Geschäftsführer</span></td></tr><tr><td class="nr">06</td><td><a href="#k-kraeutermix"><b>Kräuter Mix GmbH</b></a><span>Abtswind, DE</span></td><td class="dat">03.11.2026</td><td>Weitere Mahlanlage, Start im 2. Quartal 2027</td><td><b>André Metz</b><span>Betriebsleiter</span></td></tr><tr><td class="nr">07</td><td><a href="#k-fixkraft"><b>Fixkraft-Futtermittel GmbH</b></a><span>Enns, AT</span></td><td class="dat">14.11.2026</td><td>Ausbau für Ackerbohnen und Erbsen geplant</td><td><b>Alexander König</b><span>Betriebsleiter</span></td></tr><tr><td class="nr">08</td><td><a href="#k-granovit"><b>Granovit AG</b></a><span>Kaiseraugst, CH</span></td><td class="dat">27.10.2026</td><td>Übernahme Utro Fikovit, Produktion zieht nach Kaiseraugst</td><td><b>Andreas Fischer</b><span>Geschäftsführer und CEO</span></td></tr><tr><td class="nr">09</td><td><a href="#k-mars"><b>Mars Petcare, Werk Verden</b></a><span>Verden (Aller), DE</span></td><td class="dat">06.11.2026</td><td>Über 18 Mio. Euro für Maschinen und Anlagen bis Ende 2027</td><td><b>Jörg Werner</b><span>Plant Director Verden (Werkleiter)</span></td></tr><tr><td class="nr">10</td><td><a href="#k-reploid"><b>REPLOID Group AG</b></a><span>Wels, AT (Anlage Buchen, DE)</span></td><td class="dat">17.11.2026</td><td>Joint Venture mit PreZero, Larvenverarbeitung ab 2027</td><td><b>Jonas Finck</b><span>COO und Vorstand</span></td></tr><tr><td class="nr">11</td><td><a href="#k-aktivdog"><b>AktivDog AG</b></a><span>Schweiz (neues Werk in Ocna Sibiului, RO)</span></td><td class="dat">06.11.2026</td><td>Neues Nassfutterwerk für 8 bis 10 Mio. Euro geplant</td><td><b>Yannik Steimer</b><span>Geschäftsführer</span></td></tr><tr><td class="nr">12</td><td><a href="#k-agravis"><b>AGRAVIS, DoFu Donaufutter</b></a><span>Straubing, DE</span></td><td class="dat">16.11.2026</td><td>Keine Werksschließung 2027, Ausbau im Süden, neue Pressenlinie</td><td><b>Heiko Almann</b><span>Geschäftsführer DoFu Donaufutter GmbH</span></td></tr><tr><td class="nr">13</td><td><a href="#k-rietberg"><b>Tierfutterbetrieb Ludwig-Erhard-Straße</b></a><span>Rietberg, DE</span></td><td class="dat">21.11.2026</td><td>Großbrand in der Produktionshalle, Schaden siebenstellig</td><td><b>Heinrich-Dieter Kleinemeier</b><span>Inhaber</span></td></tr><tr><td class="nr">14</td><td><a href="#k-agrobs"><b>AGROBS GmbH &amp; Co. KG</b></a><span>Münsing-Degerndorf, DE</span></td><td class="dat">30.10.2026</td><td>Bebauungsplan für Erweiterung gebilligt, Hallen 6 und 7 genehmigt</td><td><b>Johann Fleischmann</b><span>Technischer Leiter</span></td></tr><tr><td class="nr">15</td><td><a href="#k-lgz"><b>Futtermühle Zentralschweiz AG (LGZ)</b></a><span>Sempach Station, CH</span></td><td class="dat">06.11.2026</td><td>Neue Lagerhalle neben der Futtermühle im Bau</td><td><b>Lukas Schnüriger</b><span>Leiter Produktion</span></td></tr><tr><td class="nr">16</td><td><a href="#k-apf"><b>Austria Pet Food GmbH</b></a><span>Pöttelsdorf, AT</span></td><td class="dat">23.10.2026</td><td>40 Mio. Euro Erweiterung eröffnet, Kapazität verdoppelt</td><td><b>Roland Raffer</b><span>Leiter Produktion und Supply Chain</span></td></tr><tr><td class="nr">17</td><td><a href="#k-thesing"><b>ForFarmers Thesing Mischfutter</b></a><span>Rees-Haffen, DE</span></td><td class="dat">25.11.2026</td><td>Übernahme Futtermittelhändler Lennards, mehr Menge ab 2027</td><td><b>Andreas Heisters</b><span>Produktionsleiter Rees-Haffen</span></td></tr></tbody></table></div>
+  <div class="karten">
+<article class="karte" id="k-weibel">
+  <header class="k-kopf"><span class="k-nr">01</span><div><h3>Weibel &amp; Co. AG, Wydenmühle</h3><p class="muted">Alberswil, CH · Mischfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 22.10.2026</p><p class="a-text">Die Wydenmühle baut ihre Mischfutterproduktion und den Loseverlad in Alberswil komplett neu. Laut Baustand steht der Stahlbau bis ins fünfte Stockwerk.</p><p class="warum">Im Rohbau ist die Maschinenausstattung oft noch offen. Jetzt entscheidet sich, welche Vermahlung in den Neubau kommt.</p><a href="https://www.wydenmuehle.ch/baufortschritt-3" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Patrick Weibel</p><p class="muted">Geschäftsführer und Verwaltungsratspräsident</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:patrick.weibel@wydenmuehle.ch">patrick.weibel@wydenmuehle.ch</a></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+41795471625">+41 79 547 16 25</a></p><p><a href="https://linkedin.com/in/patrick-weibel-23363187" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Technik: Lukas Stofer, Betriebsleiter und technischer Leiter Produktion.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-weibel">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> vermahlung im neubau alberswil</p>
+      <pre id="m-weibel">Guten Tag Patrick Weibel,
+
+Sie bauen in Alberswil eine der modernsten Mischfutterproduktionen der Schweiz, laut Baustand steht der Stahlbau bis ins fünfte Stockwerk.
+
+Wir bauen bei Tietjen Hammermühlen für Mischfutterwerke. Hankkija in Finnland hat nach dem Tausch der alten Mühle 20 % mehr Durchsatz erreicht.
+
+Ist die Vermahlung für den Neubau schon vergeben? Wenn nicht, schicke ich Ihnen gern zwei Referenzen aus Werken ähnlicher Größe.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-canina">
+  <header class="k-kopf"><span class="k-nr">02</span><div><h3>Canina pharma GmbH</h3><p class="muted">Hamm, DE · Ergänzungsfutter Heimtier</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 06.11.2026</p><p class="a-text">Canina investiert rund 5,6 Mio. Euro in Hamm-Rhynern. Geschäftsführer Tim Spanke nannte im November die Technik: unter anderem eine zusätzliche Mischmaschine und Siebtechnik.</p><p class="warum">Die neuen Flächen stehen ab Mai 2027, Vollbetrieb ist für Herbst 2027 geplant. Die Technik wird jetzt ausgewählt.</p><a href="https://globalpetindustry.com/news/european-pet-companies-scale-up-production-operations" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>14.10.2026</time> Erste Meldung zur Investition von 5,6 Mio. Euro in Hamm-Rhynern. <a href="https://www.zza-online.de/industrie/canina-investiert-rund-56-millionen-euro" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Tim Spanke</p><p class="muted">Geschäftsführer</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:tim.spanke@canina.de">tim.spanke@canina.de</a></p><p class="kd"><span class="lbl">Telefon</span> <span>+49 2385 92020-0</span> <span class="muted">(Zentrale)</span></p><p><a href="https://linkedin.com/in/tim-spanke-091b89110" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Produktion: Kader Keles, Produktionsleiter.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-canina">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> technik für hamm-rhynern</p>
+      <pre id="m-canina">Guten Tag Tim Spanke,
+
+Sie haben im November die Technik für die Erweiterung in Hamm-Rhynern skizziert, mit zusätzlicher Mischmaschine und Siebtechnik.
+
+Bei Ergänzungsfutter mit vielen Rohstoffen ist die Zerkleinerung vor dem Mischer oft der Engpass. Wir bauen bei Tietjen Mahl- und Siebmodule für Heimtierfutter, zuletzt eine Kombination aus Hammermühle und Plansichter für einen Premium-Hersteller in Brasilien.
+
+Darf ich Ihnen zeigen, wie so ein Modul für Ihre Rezepturen aussehen würde?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-petfoodco">
+  <header class="k-kopf"><span class="k-nr">03</span><div><h3>The Petfood Company GmbH</h3><p class="muted">Bocholt, DE · Heimtierfutter (Konserven)</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 02.12.2026</p><p class="a-text">Antrag auf Änderung der Konservenanlage in Bocholt. Laut Bekanntmachung des Kreises ist für frische Rohware bei Bedarf eine Vorzerkleinerung vorgesehen.</p><p class="warum">Vorzerkleinerung frischer tierischer Rohware ist genau das Einsatzfeld einer Nasshammermühle. Das Verfahren läuft, die Technik ist noch nicht genannt.</p><a href="https://www.kreis-borken.de/de-wAssets/docs/kreisregion/bauen-ordnung/bauen-wohnen/oeffentliche-bekanntmachungen/VOe-UVPG/2026-12-02-Veroeffentlichung-5-UVPG-The-Petfood-Company-GmbH.pdf" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Christoph Mümken</p><p class="muted">Technischer Leiter, Werk Bocholt</p><p class="kd"><span class="lbl">Mail</span> <span class="muted">keine persönliche Adresse gefunden</span></p><p class="kd"><span class="lbl">Telefon</span> <span>+49 2871 34990</span> <span class="muted">(Zentrale)</span></p><p><span class="muted">kein LinkedIn-Profil, über die Zentrale</span></p><p class="hinweis">Gehört zur Westfleisch-Gruppe. Geschäftsführer: Johannes Steinhoff.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder Anruf</p><button type="button" class="kopie" data-ziel="m-petfoodco">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> vorzerkleinerung in bocholt</p>
+      <pre id="m-petfoodco">Guten Tag Christoph Mümken,
+
+laut Bekanntmachung des Kreises Borken plant The Petfood Company in Bocholt eine Vorzerkleinerung für frische Rohware.
+
+Dafür bauen wir bei Tietjen Nasshammermühlen, die tierische Rohstoffe in einem Durchgang pumpfähig machen.
+
+Lohnt sich ein kurzer Austausch, bevor die Technik festgelegt ist? Ich bringe gern Zahlen aus vergleichbaren Anlagen mit.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-sonac">
+  <header class="k-kopf"><span class="k-nr">04</span><div><h3>Sonac Mering GmbH</h3><p class="muted">Mering, DE · Futtermittel aus tierischen Nebenprodukten</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 20.11.2026</p><p class="a-text">Genehmigungsverfahren für die Futtermittelherstellung in Mering: neue Rohwarenannahmehalle, neue Zufahrt mit Waage, Maschinen und Aggregate ziehen um.</p><p class="warum">Wenn Aggregate ohnehin versetzt werden, ist das der günstigste Zeitpunkt, eine alte Zerkleinerung zu ersetzen statt umzusetzen.</p><a href="https://www.lra-aic-fdb.de/wp-content/uploads/2026/11/2026-11-20_Veroeffentlichungstext-Vorhaben-und-Antragsunterlagen.pdf" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>10.12.2026</time> Zweites Verfahren zur Änderung der Niederschlagswasserbeseitigung im Zuge der Umstrukturierung des Geländes. <a href="https://www.lra-aic-fdb.de/wp-content/uploads/2026/12/2026-12-10_Veroeffentlichungstext-Vorhaben-und-Antragsunterlagen-Wasserrechtsantrag.pdf" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Markus Bichlmaier</p><p class="muted">Werkleiter Mering</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:markus.bichlmaier@sonac.biz">markus.bichlmaier@sonac.biz</a></p><p class="kd"><span class="lbl">Telefon</span> <span>+49 8233 7406-0</span> <span class="muted">(Zentrale)</span></p><p><span class="muted">kein LinkedIn-Profil, über die Zentrale</span></p><p class="hinweis">Gehört zu Darling Ingredients. Bei Prozesstechnik entscheidet das Werk mit. Geschäftsführer: Stefan Schlecht.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder Anruf</p><button type="button" class="kopie" data-ziel="m-sonac">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> zerkleinerung beim umbau in mering</p>
+      <pre id="m-sonac">Guten Tag Markus Bichlmaier,
+
+Sonac baut in Mering die Rohwarenannahme neu und versetzt dabei Maschinen und Aggregate, so steht es in der Bekanntmachung vom 20.11.
+
+Wer Aggregate ohnehin bewegt, fragt sich oft, ob die alte Zerkleinerung mit umzieht oder ersetzt wird. Wir bauen bei Tietjen Hammermühlen für tierische Nebenprodukte, etwa für die Fischmehlfabrik in Cuxhaven.
+
+Ist die Zerkleinerung beim Umbau ein Thema?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-oschaetzchen">
+  <header class="k-kopf"><span class="k-nr">05</span><div><h3>Schweinemast Oschätzchen GmbH</h3><p class="muted">Bad Liebenwerda, DE · Mischfutterwerk (Eigenbedarf)</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 20.11.2026</p><p class="a-text">Im Mischfutterwerk Oschätzchen hat ein Heißläufer in der Mühle einen Brand ausgelöst. Die Feuerwehr wurde vorsorglich gerufen.</p><p class="warum">Ein Heißläufer heißt meist Lager- oder Rotorschaden. Die Frage nach Reparatur oder Ersatz stellt sich jetzt.</p><a href="https://www.lr-online.de/lausitz/elsterwerda/brand-bei-oschaetzchen-heisslaeufer-in-der-muehle-des-mischfutterwerkes-79744132.html" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Alexander Osterhuber</p><p class="muted">Geschäftsführer</p><p class="kd"><span class="lbl">Mail</span> <span class="muted">keine persönliche Adresse gefunden</span></p><p class="kd"><span class="lbl">Telefon</span> <span>+49 35341 2087</span> <span class="muted">(Zentrale)</span></p><p><span class="muted">kein LinkedIn-Profil, über die Zentrale</span></p><p class="hinweis">Kleiner Betrieb mit eigenem Mischfutterwerk. Ein Anruf über die Zentrale wirkt hier besser als eine Mail.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder Anruf</p><button type="button" class="kopie" data-ziel="m-oschaetzchen">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> ihre mühle in oschätzchen</p>
+      <pre id="m-oschaetzchen">Guten Tag Alexander Osterhuber,
+
+ich habe vom Heißläufer in der Mühle Ihres Mischfutterwerks in Oschätzchen gelesen. Gut, dass es bei einem kleinen Brand geblieben ist.
+
+Steht die Mühle jetzt zur Reparatur an, oder denken Sie über einen Ersatz nach? Wir bauen bei Tietjen Hammermühlen für Mischfutter und schicken Ihnen gern ein Angebot zum Vergleich.
+
+Ein Anruf genügt, ein Termin ist dafür nicht nötig.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-kraeutermix">
+  <header class="k-kopf"><span class="k-nr">06</span><div><h3>Kräuter Mix GmbH</h3><p class="muted">Abtswind, DE · Kräuter und Gewürze</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 03.11.2026</p><p class="a-text">Kräuter Mix stellt die eigene Vermahlung in den Mittelpunkt. Eine zusätzliche Mahlanlage für pflanzliche Produkte ist projektiert, Inbetriebnahme im zweiten Quartal 2027.</p><p class="warum">Eine Mahlanlage mit Start im Frühjahr 2027 wird in diesen Wochen vergeben.</p><a href="https://www.kraeuter-mix.de/unternehmensnachrichten/natuerliche-rohstoffe-zuverlaessig-beschaffen-und-individuell-verarbeiten" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">André Metz</p><p class="muted">Betriebsleiter</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:andre.metz@kraeuter-mix.de">andre.metz@kraeuter-mix.de</a></p><p class="kd"><span class="lbl">Telefon</span> <span>+49 9383 204-0</span> <span class="muted">(Zentrale)</span></p><p><a href="https://www.linkedin.com/in/andre-metz-400b04270" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Kein Futtermittelhersteller. Tietjen führt die Vermahlung von Kräutern und Gewürzen als eigenes Einsatzfeld, deshalb als Zusatz dabei.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-kraeutermix">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> neue mahlanlage 2027</p>
+      <pre id="m-kraeutermix">Guten Tag André Metz,
+
+für das zweite Quartal 2027 ist bei Kräuter Mix eine weitere Mahlanlage für pflanzliche Produkte geplant.
+
+Wir bauen bei Tietjen Hammermühlen für Kräuter und Gewürze, mit schnellem Siebwechsel für häufige Sortenwechsel.
+
+Ist die Technik für die neue Anlage schon festgelegt? Wenn nicht, schicke ich Ihnen gern eine Referenz aus der Gewürzvermahlung.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-fixkraft">
+  <header class="k-kopf"><span class="k-nr">07</span><div><h3>Fixkraft-Futtermittel GmbH</h3><p class="muted">Enns, AT · Mischfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 14.11.2026</p><p class="a-text">Fixkraft plant den Ausbau der neuen Veredelungsanlage in Enns für weitere Rohwaren wie Ackerbohnen und Erbsen.</p><p class="warum">Hülsenfrüchte stellen andere Anforderungen an die Vermahlung als Soja. Für die Ausbaustufe ist eine eigene Aufbereitung zu klären.</p><a href="https://www.lebensmittelindustrie.com/produktion/amandus-kahl-und-schule-muehlenbau-realisieren-neue-veredelungsanlage" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>19.10.2026</time> Veredelungsanlage für Soja und Raps in Betrieb genommen. <a href="https://feedmagazine-kraftfutter.agrarzeitung.de/wirtschaft/nachrichten/mischfutter-fixkraft-veredelt-soja-und-raps-selbst-159695" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Alexander König</p><p class="muted">Betriebsleiter</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:alexander.koenig@fixkraft.at">alexander.koenig@fixkraft.at</a></p><p class="kd"><span class="lbl">Telefon</span> <span>+43 7223 84477</span> <span class="muted">(Zentrale)</span></p><p><a href="https://linkedin.com/in/alexander-k%C3%B6nig-0ab92651" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Die erste Stufe hat ein Wettbewerber gebaut. Der Ansatz ist die Ausbaustufe, nicht der Ersatz.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-fixkraft">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> ackerbohnen und erbsen in enns</p>
+      <pre id="m-fixkraft">Guten Tag Alexander König,
+
+gratuliere zur neuen Veredelungsanlage in Enns. Laut Fachpresse soll sie bald auch Ackerbohnen und Erbsen verarbeiten.
+
+Hülsenfrüchte verhalten sich in der Vermahlung anders als Soja, vor allem beim Schalenanteil und bei der Feinheit. Wir bauen bei Tietjen Mühlen für genau diese Rohstoffe.
+
+Lohnt sich ein Vergleich, bevor die Technik für die Ausbaustufe steht?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-granovit">
+  <header class="k-kopf"><span class="k-nr">08</span><div><h3>Granovit AG</h3><p class="muted">Kaiseraugst, CH · Mischfutter und Heimtierfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 27.10.2026</p><p class="a-text">Granovit übernimmt Utro Fikovit und verlagert deren Produktion von Emmen nach Kaiseraugst.</p><p class="warum">Mehr Mengen und mehr Rezepturen im selben Werk landen zuerst bei der Vermahlung. Laut Bericht soll die bestehende Anlage das tragen.</p><a href="https://www.aargauerzeitung.ch/aargau/fricktal/granovit-uebernimmt-utro-fikovit-und-verlagert-produktion-nach-kaiseraugst-ld.4256685" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>18.11.2026</time> Zusammenschluss von Granovit und Utro Fikovit vollzogen. <a href="https://dealorigination.de/deals/utro-fikovit-granovit-2026-09" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Andreas Fischer</p><p class="muted">Geschäftsführer und CEO</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:andreas.fischer@granovit.ch">andreas.fischer@granovit.ch</a></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+41768012959">+41 76 801 29 59</a></p><p><a href="https://linkedin.com/in/andreas-fischer-856553250" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Produktion: Hans Beer, Leiter Business Unit Produktion.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-granovit">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> mehr menge in kaiseraugst</p>
+      <pre id="m-granovit">Guten Tag Andreas Fischer,
+
+mit der Übernahme von Utro Fikovit kommt deren Produktion nach Kaiseraugst.
+
+Mehr Mengen und mehr Rezepturen im selben Werk landen meist zuerst bei der Vermahlung. Wir bauen bei Tietjen Hammermühlen mit schnellem Siebwechsel für Werke mit vielen Sorten.
+
+Ist die Vermahlung in Kaiseraugst auf die zusätzlichen Mengen ausgelegt? Ich schicke Ihnen gern eine kurze Einschätzung.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-mars">
+  <header class="k-kopf"><span class="k-nr">09</span><div><h3>Mars Petcare, Werk Verden</h3><p class="muted">Verden (Aller), DE · Heimtierfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 06.11.2026</p><p class="a-text">Mars investiert bis Ende 2027 rund 85 Mio. Euro in deutsche Standorte, davon über 18 Mio. Euro für Maschinen und Anlagen im Tiernahrungswerk Verden.</p><p class="warum">Die Maschinen werden bis Ende 2027 beschafft. Bei Prozesstechnik entscheidet das Werk mit.</p><a href="https://globalpetindustry.com/news/european-pet-companies-scale-up-production-operations" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>09.10.2026</time> Erste Meldung zur Investition von 85 Mio. Euro in deutsche Standorte. <a href="https://www.yumda.com/de/news/1190046/mars-baut-engagement-am-produktionsstandort-deutschland-weiter-aus.html" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Jörg Werner</p><p class="muted">Plant Director Verden (Werkleiter)</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:joerg.werner@effem.com">joerg.werner@effem.com</a></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+4915164964529">+49 1516 4964529</a></p><p><a href="https://linkedin.com/in/joerg-werner-13123a126" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Konzernwerk. Ansatz über den Werkleiter, nicht über den Zentraleinkauf.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-mars">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> maschinen für verden</p>
+      <pre id="m-mars">Guten Tag Jörg Werner,
+
+Mars steckt bis Ende 2027 über 18 Mio. Euro in Maschinen und Anlagen in Verden.
+
+Wir bauen bei Tietjen Mahlsysteme für Futter mit wenig Energie je Tonne. In einem britischen Mischfutterwerk haben wir die Verluste mit IE5-Antrieben um bis zu 40 % gesenkt.
+
+Ist die Rohstoffaufbereitung Teil des Pakets in Verden?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-reploid">
+  <header class="k-kopf"><span class="k-nr">10</span><div><h3>REPLOID Group AG</h3><p class="muted">Wels, AT (Anlage Buchen, DE) · Insektenprotein</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 17.11.2026</p><p class="a-text">REPLOID und PreZero gründen ein Joint Venture für Insektenprotein aus Larven. Die Verarbeitungsanlage in Buchen soll 2027 in Betrieb gehen.</p><p class="warum">Bis zur Inbetriebnahme 2027 muss die Verarbeitungstechnik stehen, und die Aufbereitung der frischen Larven steht am Anfang.</p><a href="https://www.ots.at/presseaussendung/EQS_20261117_EQS0005/eqs-adhoc-reploid-group-ag-joint-venture-mit-prezero-zur-produktion-von-insektenprotein-mit-geaenderten-beteiligungsverhaeltnissen" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Jonas Finck</p><p class="muted">COO und Vorstand, verantwortlich für Technik und Produktion</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:finck@reploid.eu">finck@reploid.eu</a></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+491797394690">+49 179 7394690</a></p><p><a href="https://linkedin.com/in/jonas-finck-bb9b961a5" target="_blank" rel="noopener">LinkedIn-Profil</a></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-reploid">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> larvenverarbeitung in buchen</p>
+      <pre id="m-reploid">Guten Tag Jonas Finck,
+
+mit dem Joint Venture mit PreZero soll die Larvenverarbeitung in Buchen 2027 laufen.
+
+Wir bauen bei Tietjen Nasshammermühlen, die frische Larven in einem Schritt für die Trennung von Protein und Fett aufbereiten.
+
+Steht die Technik für Buchen schon? Wenn nicht, zeige ich Ihnen gern in 20 Minuten, wie wir Larven aufbereiten.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-aktivdog">
+  <header class="k-kopf"><span class="k-nr">11</span><div><h3>AktivDog AG</h3><p class="muted">Schweiz (neues Werk in Ocna Sibiului, RO) · Heimtierfutter (Nassfutter)</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 06.11.2026</p><p class="a-text">AktivDog plant eine neue Nassfutterproduktion für 8 bis 10 Mio. Euro. Der Bauantrag ist in Vorbereitung, die Genehmigung wird bis Mitte 2027 erwartet.</p><p class="warum">Das Projekt ist ganz am Anfang. Wer jetzt mit am Tisch sitzt, prägt die Auslegung der Rohstoffaufbereitung, bevor ein Planer sie festschreibt.</p><a href="https://globalpetindustry.com/news/european-pet-companies-scale-up-production-operations" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Yannik Steimer</p><p class="muted">Geschäftsführer</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:yannik.steimer@aktivdog.ch">yannik.steimer@aktivdog.ch</a></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+41766059133">+41 76 605 91 33</a></p><p><a href="https://linkedin.com/in/yannik-steimer-030351123" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Entschieden wird in der Schweiz, gebaut in Rumänien. Tietjen liefert weltweit, deshalb dabei, aber als einzige Karte mit Werk außerhalb von Deutschland, Österreich und der Schweiz.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-aktivdog">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> rohstoffaufbereitung fürs neue werk</p>
+      <pre id="m-aktivdog">Guten Tag Yannik Steimer,
+
+Sie planen ein neues Werk für Nassfutter, der Bauantrag ist laut GlobalPETS in Vorbereitung.
+
+In dieser Phase lohnt der Blick auf die Rohstoffaufbereitung, bevor der Anlagenplaner sie festlegt. Wir bauen bei Tietjen Nasshammermühlen, die frische tierische Rohware in einem Schritt pumpfähig machen, unter anderem für Heimtierfutterwerke in Brasilien und Südafrika.
+
+Darf ich Ihnen zwei Varianten skizzieren, solange das Layout noch offen ist?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-agravis">
+  <header class="k-kopf"><span class="k-nr">12</span><div><h3>AGRAVIS, DoFu Donaufutter</h3><p class="muted">Straubing, DE · Mischfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 16.11.2026</p><p class="a-text">AGRAVIS schließt 2027 kein Mischfutterwerk und baut das Futtergeschäft in Süddeutschland aus. Laut Energieeffizienzplan ist eine neue Pressenlinie in Arbeit.</p><p class="warum">Wer Werke hält statt schließt, modernisiert sie. Eine neue Pressenlinie braucht davor eine Vermahlung, die mithält.</p><a href="https://www.agrarwelt.com/agravis-haelt-an-mischfutterwerken-fest-und-expandiert-im-sueden" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Heiko Almann</p><p class="muted">Geschäftsführer DoFu Donaufutter GmbH</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:heiko.almann@agravis.de">heiko.almann@agravis.de</a></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+491722323429">+49 172 2323429</a></p><p><a href="https://linkedin.com/in/heiko-almann-284940b2" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Konzern. Ansatz über das Werk Straubing. Ob er die Pressenlinie verantwortet, ist nicht belegt.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-agravis">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> vermahlung in straubing</p>
+      <pre id="m-agravis">Guten Tag Heiko Almann,
+
+AGRAVIS will das Futtergeschäft im Süden ausbauen und 2027 keine Werke schließen, so war es auf der EuroTier zu hören.
+
+Wer seine Werke hält, modernisiert sie, und eine neue Pressenlinie braucht davor eine Vermahlung, die mithält. Wir bauen bei Tietjen Hammermühlen für Mischfutter, die mit IE5-Antrieben deutlich weniger Strom je Tonne brauchen.
+
+Ist in Straubing in den nächsten Monaten etwas an der Vermahlung geplant?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-rietberg">
+  <header class="k-kopf"><span class="k-nr">13</span><div><h3>Tierfutterbetrieb Ludwig-Erhard-Straße</h3><p class="muted">Rietberg, DE · Tierfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 21.11.2026</p><p class="a-text">Großbrand in der Produktionshalle eines Tierfutterbetriebs an der Ludwig-Erhard-Straße in Rietberg. Drei Leichtverletzte, Schaden laut Polizei im niedrigen siebenstelligen Bereich.</p><p class="warum">Nach einem Brand wird neu ausgerüstet. Für die Versicherung braucht der Betrieb Vergleichsangebote.</p><a href="https://www.radioguetersloh.de/nachrichten/polizeibericht/feuer-in-rietberg-drei-personen-verletzt.html" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Heinrich-Dieter Kleinemeier</p><p class="muted">Inhaber, Kleinemeier Tiernahrung (Zuordnung prüfen)</p><p class="kd"><span class="lbl">Mail</span> <span class="muted">keine persönliche Adresse gefunden</span></p><p class="kd"><span class="lbl">Telefon</span> <span>+49 5244 78654</span> <span class="muted">(Zentrale)</span></p><p><span class="muted">kein LinkedIn-Profil, über die Zentrale</span></p><p class="hinweis">Die Meldungen nennen den Betrieb nicht. An der Adresse sitzt Kleinemeier Tiernahrung. Vor dem Versand am Telefon bestätigen.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder Anruf</p><button type="button" class="kopie" data-ziel="m-rietberg">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> nach dem brand in rietberg</p>
+      <pre id="m-rietberg">Guten Tag Heinrich-Dieter Kleinemeier,
+
+ich habe vom Brand in Ihrer Produktionshalle gelesen und hoffe, Ihre Mitarbeiter sind wieder wohlauf.
+
+Falls beim Wiederaufbau auch Mühle oder Mahltechnik ersetzt werden müssen: Wir bauen bei Tietjen Hammermühlen für Futtermittel und schicken Ihnen gern ein Angebot, damit Sie für die Versicherung einen Vergleich haben.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-agrobs">
+  <header class="k-kopf"><span class="k-nr">14</span><div><h3>AGROBS GmbH &amp; Co. KG</h3><p class="muted">Münsing-Degerndorf, DE · Pferdefutter aus Heu und Gräsern</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 30.10.2026</p><p class="a-text">Der Gemeinderat Münsing hat den Bebauungsplan für die Erweiterung von Agrobs in Degerndorf gebilligt. Die Hallen 6 und 7 sind bereits genehmigt.</p><p class="warum">Agrobs verarbeitet Halmgut zu Pferdefutter. Mit mehr Menge wird die Zerkleinerung zum Engpass, und Tietjen baut eigene Mühlen für Stroh und Heu.</p><a href="https://www.merkur.de/lokales/wolfratshausen/muensing-ort29101/agrobs-will-in-degerndorf-expandieren-gruene-sprechen-von-industrieschlucht-94566640.html" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Johann Fleischmann</p><p class="muted">Technischer Leiter</p><p class="kd"><span class="lbl">Mail</span> <span class="muted">keine persönliche Adresse gefunden</span></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+491743352509">+49 174 3352509</a></p><p><a href="https://linkedin.com/in/fleischmann-johann-ba949414a" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p class="hinweis">Die Neubauten sind laut Bericht vor allem Lager und Verwaltung. Die Hallen warten auf eine Gerichtsentscheidung.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-agrobs">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> halmgut und wachstum in degerndorf</p>
+      <pre id="m-agrobs">Guten Tag Johann Fleischmann,
+
+Agrobs wächst in Degerndorf weiter, der Bebauungsplan ist auf dem Weg und die Hallen 6 und 7 sind genehmigt.
+
+Mit mehr Menge wird bei Heu und Gräsern die Zerkleinerung schnell zum Engpass. Wir bauen bei Tietjen Mühlen für Halmgut, die Fasern schonend auf Länge bringen.
+
+Ist bei der Vermahlung mit dem Wachstum etwas geplant?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-lgz">
+  <header class="k-kopf"><span class="k-nr">15</span><div><h3>Futtermühle Zentralschweiz AG (LGZ)</h3><p class="muted">Sempach Station, CH · Mischfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 06.11.2026</p><p class="a-text">Baustart für eine dreistöckige Lagerhalle mit rund 4.500 m² direkt neben der Futtermühle in Sempach Station.</p><p class="warum">Mehr Lager heißt mehr Rohware und mehr Durchsatz in der Mühle daneben.</p><a href="https://www.lgz.swiss/aktuelles" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Lukas Schnüriger</p><p class="muted">Leiter Produktion</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:lukas.schnueriger@lgz.swiss">lukas.schnueriger@lgz.swiss</a></p><p class="kd"><span class="lbl">Telefon</span> <span>+41 41 785 13 73</span> <span class="muted">(Zentrale)</span></p><p><span class="muted">kein LinkedIn-Profil, über die Zentrale</span></p><p class="hinweis">Geschäftsführer LGZ und Futtermühle: Toni Matter.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder Anruf</p><button type="button" class="kopie" data-ziel="m-lgz">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> mehr durchsatz in sempach</p>
+      <pre id="m-lgz">Guten Tag Lukas Schnüriger,
+
+neben Ihrer Futtermühle in Sempach Station entsteht gerade eine neue Lagerhalle mit rund 4.500 m². Mehr Lager heißt meist auch mehr Durchsatz in der Mühle.
+
+Wir bauen bei Tietjen Hammermühlen für Mischfutterwerke. Hankkija in Finnland hat nach dem Mühlentausch 20 % mehr Leistung erreicht.
+
+Ist die Vermahlung für die größeren Mengen ausgelegt?
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-apf">
+  <header class="k-kopf"><span class="k-nr">16</span><div><h3>Austria Pet Food GmbH</h3><p class="muted">Pöttelsdorf, AT · Heimtierfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 23.10.2026</p><p class="a-text">Werkserweiterung in Pöttelsdorf für rund 40 Mio. Euro eröffnet. Die Kapazität ist auf 90.000 Tonnen im Jahr verdoppelt.</p><p class="warum">Die neue Linie ist im Hochlauf. Jetzt zeigt sich, wo die Aufbereitung nicht mit der Menge mithält.</p><a href="https://wirtschaftsagentur-burgenland.at/presseinformationen/austria-pet-food-eroeffnete-werkserweiterung-rund-40-millionen-euro-fuer-wachstum-in-poettelsdorf/" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Roland Raffer</p><p class="muted">Leiter Produktion und Supply Chain</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:roland.raffer@austriapetfood.at">roland.raffer@austriapetfood.at</a></p><p class="kd"><span class="lbl">Telefon</span> <a href="tel:+43677408272">+43 677 408272</a></p><p><span class="muted">kein LinkedIn-Profil, über die Zentrale</span></p><p class="hinweis">Geschäftsführer: Bernd Berghofer (linkedin.com/in/bernd-berghofer-21442516).</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder Anruf</p><button type="button" class="kopie" data-ziel="m-apf">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> aufbereitung bei 90.000 tonnen</p>
+      <pre id="m-apf">Guten Tag Roland Raffer,
+
+gratuliere zur Erweiterung in Pöttelsdorf und zur doppelten Kapazität.
+
+Im Hochlauf zeigt sich meist zuerst, ob die Rohstoffaufbereitung mit der neuen Menge mithält. Wir bauen bei Tietjen Mahlmodule für Heimtierfutter, etwa für einen Hersteller in Südafrika mit spürbar mehr Ausbeute.
+
+Wenn die Aufbereitung bei 90.000 Tonnen zum Thema wird, schicke ich Ihnen gern Zahlen aus vergleichbaren Werken.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-thesing">
+  <header class="k-kopf"><span class="k-nr">17</span><div><h3>ForFarmers Thesing Mischfutter</h3><p class="muted">Rees-Haffen, DE · Mischfutter</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 25.11.2026</p><p class="a-text">ForFarmers Thesing übernimmt den Futtermittelhändler Heinz Lennards. Der Abschluss ist für Anfang 2027 geplant.</p><p class="warum">Mehr Absatz am Niederrhein läuft über das Werk Rees-Haffen.</p><a href="https://www.antenneniederrhein.de/artikel/rees-for-farmers-thesing-uebernimmt-futtermittelhaendler-2815771" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Andreas Heisters</p><p class="muted">Produktionsleiter Rees-Haffen</p><p class="kd"><span class="lbl">Mail</span> <a href="mailto:andreas.heisters@forfarmers.eu">andreas.heisters@forfarmers.eu</a></p><p class="kd"><span class="lbl">Telefon</span> <span>+49 2857 41100</span> <span class="muted">(Zentrale)</span></p><p><span class="muted">kein LinkedIn-Profil, über die Zentrale</span></p><p class="hinweis">Gehört zu ForFarmers. Geschäftsführung: Marie-Christine Thesing.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder Anruf</p><button type="button" class="kopie" data-ziel="m-thesing">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> mehr menge in rees-haffen</p>
+      <pre id="m-thesing">Guten Tag Andreas Heisters,
+
+mit der Übernahme von Heinz Lennards kommt ab 2027 zusätzliche Menge auf das Werk Rees-Haffen zu.
+
+Wir bauen bei Tietjen Hammermühlen für Mischfutter, die mit IE5-Antrieben bis zu 40 % weniger Verluste haben.
+
+Ist die Vermahlung in Rees-Haffen auf das Plus ausgelegt? Ich schicke Ihnen gern eine kurze Einschätzung.
+
+Freundliche Grüße
+Eike Diekmann
+Sales Engineer
+Tietjen Verfahrenstechnik GmbH
+Tel. +49 4106 6333-28 · Mobil +49 151 26209861
+e.diekmann@tietjen-original.com</pre>
+    </div>
+  </div>
+</article>
+  </div>
+</div></section>
+
+<section class="sec sand"><div class="inner">
+  <p class="lbl">Umsetzung</p>
+  <h2>So arbeitet ihr die 17 Karten ab</h2>
+  <div class="schritte">
+    <article><p class="lbl">Diese Woche</p><h3>Fünf Karten am Tag</h3><p>Oben anfangen. Nachricht von der Karte kopieren und per E-Mail oder nach der Vernetzung auf LinkedIn schicken. Bei Karte 05 und 13 zuerst anrufen, dort geht es um einen Schaden.</p></article>
+    <article><p class="lbl">Bei Antwort</p><h3>Binnen 15 Minuten anrufen</h3><p>Nicht zurückschreiben, anrufen. Ziel ist ein Termin, bei dem es um das konkrete Projekt im Werk geht.</p></article>
+    <article><p class="lbl">Nach einer Woche</p><h3>Einmal nachfassen</h3><p>Ohne Antwort einmal kurz fragen, ob die Vermahlung für das Projekt schon vergeben ist. Danach liegen lassen und beim nächsten Anlass wiederkommen.</p></article>
+  </div>
+  <div class="schluss">
+    <div class="aus"><p class="lbl">Bewusst nicht dabei</p><p>Zugesagt waren 20, es sind 17. Lieber 17 belastbare Anlässe als 20 mit vier schwachen. Aussortiert: deuka (Werk Edderitz im September übernommen) und Likra (Erweiterung im September eröffnet), beide älter als 60 Tage. Mönsheimer Mühle und BEWITAL, weil die neuen Anlagen schon laufen. Denkavit, weil der Ausbau das Werk in den Niederlanden betrifft. Olberts, weil die Genehmigung keine neue Kapazität bringt. Reine Führungswechsel ohne Projekt. Wettbewerber im Mühlenbau, bestehende Tietjen-Kunden laut Referenzseite und Werke außerhalb von Deutschland, Österreich und der Schweiz.</p></div>
+    <div class="cta"><img src="data:image/webp;base64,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" alt="Florian Lapiz"><div><h3>Diese Woche jede Woche, bis zum Termin</h3><p>Futtermittelwerke bauen, ziehen um und ersetzen Mühlen, ohne es auszuschreiben. Wie das System sie für Tietjen findet, anspricht, nachfasst und eurem Vertrieb die Termine übergibt, zeige ich in 20 Minuten.</p><a class="btn" href="https://florianlapiz.de/diagnose" target="_blank" rel="noopener">Termin wählen</a></div></div>
+  </div>
+</div></section>
+<footer class="fuss"><div class="inner">Florian Lapiz · FL Digital · florianlapiz.de · Alle Anlässe mit Quelle, geprüft am 14.12.2026 · Gestaltung angelehnt an tietjen-original.com</div></footer>
+
+<script>
+document.querySelectorAll('.kopie').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var el = document.getElementById(b.dataset.ziel);
+    var fertig = function () { b.textContent = 'Kopiert'; b.classList.add('ok'); setTimeout(function () { b.textContent = 'Text kopieren'; b.classList.remove('ok'); }, 1800); };
+    var markieren = function () { var r = document.createRange(); r.selectNodeContents(el); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Markiert, jetzt kopieren'; };
+    try { navigator.clipboard.writeText(el.textContent).then(fertig, markieren); } catch (e) { markieren(); }
+  });
+});
+</script>
+</body></html>
