@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>time change: 20 Anlässe</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: dunkler Kopf mit der Antwort, Vergleich, System und Einwand, Übersicht, 18 Karten, drei Schritte */
+:root {
+  --ink: #000000; --paper: #FFFFFF; --sand: #F4F4F4; --text: #090909; --muted: #5F666F;
+  --line: rgba(10,10,10,0.12); --cream: #F5F3EF; --cream-muted: rgba(245,243,239,0.72); --cream-line: rgba(255,255,255,0.14);
+  --accent: #FF6B35; --accent-text: #B4441C; --accent-soft: #FFF2EC; --card: #FFFFFF; --panel: #F4F4F4;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #121010; --sand: #1A1715; --text: #F2EEE9; --muted: #B3AAA0; --line: rgba(255,255,255,0.13);
+  --accent-text: #FF9A5C; --accent-soft: #2A1A10; --card: #181513; --panel: #201C19; --ink: #050505; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #121010; --sand: #1A1715; --text: #F2EEE9; --muted: #B3AAA0; --line: rgba(255,255,255,0.13);
+  --accent-text: #FF9A5C; --accent-soft: #2A1A10; --card: #181513; --panel: #201C19; --ink: #050505; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { font-weight: 300; background: var(--paper); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent-text); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+.inner { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.muted { color: var(--muted); }
+.lbl { margin: 0 0 6px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+.hero { position: relative; overflow: hidden; background: var(--ink); color: var(--cream); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + clamp(36px, 7vw, 76px)); padding-bottom: clamp(32px, 6vw, 60px); }
+.hero::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 85% 65% at 12% 0%, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.06) 34%, transparent 64%); pointer-events: none; }
+.hero .inner { position: relative; z-index: 1; }
+.from { display: flex; align-items: center; gap: 12px; margin: 0 0 22px; font-size: 14px; color: var(--cream-muted); }
+.from img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.from b { color: var(--cream); }
+h1 { font-size: clamp(32px, 5.4vw, 58px); line-height: 1.04; font-weight: 500; letter-spacing: -0.03em; max-width: 16em; }
+h1 em { font-style: normal; color: var(--accent); }
+.lead { margin: 20px 0 0; max-width: 44em; font-size: clamp(17px, 1.9vw, 20px); line-height: 1.5; color: var(--cream-muted); }
+.lead b { color: var(--cream); font-weight: 600; }
+.kpis { margin-top: clamp(26px, 5vw, 40px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.kpi { min-width: 0; border: 1px solid var(--cream-line); border-radius: 3px; padding: 14px 16px; }
+.kpi b { display: block; font-family: var(--display); font-size: clamp(28px, 3.4vw, 38px); line-height: 1.05; font-variant-numeric: tabular-nums; color: var(--cream); }
+.kpi span { display: block; margin-top: 6px; font-size: 13px; color: var(--cream-muted); }
+.btn { display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 24px; border-radius: 25px; background: var(--accent); color: #0A0A0A; font-weight: 500; text-decoration: none; }
+.btn:hover { filter: brightness(1.06); }
+.hero-cta { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.hero-cta small { color: var(--cream-muted); font-size: 14px; }
+.sec { padding-block: clamp(44px, 7vw, 80px); }
+.sec.sand { background: var(--sand); }
+h2 { font-size: clamp(25px, 3.4vw, 36px); line-height: 1.1; font-weight: 500; letter-spacing: -0.025em; }
+.intro { margin: 12px 0 0; max-width: 46em; color: var(--muted); }
+.vg { margin-top: 28px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 16px; }
+.vg > div { min-width: 0; border-radius: 3px; padding: clamp(18px, 2.6vw, 26px); }
+.vg .roh { background: var(--panel); }
+.vg .fertig { background: var(--card); border: 1.5px solid var(--text); }
+.vg h3 { font-size: 20px; margin-bottom: 10px; }
+.vz { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.vz .lbl { margin: 0; }
+.roh .vz span:last-child { font-family: var(--mono); font-size: 13.5px; overflow-wrap: anywhere; }
+.leer { font-family: var(--mono); font-size: 13px; color: var(--muted); text-decoration: line-through; }
+.vz.hl { background: var(--accent-soft); border-left: 3px solid var(--accent); padding-left: 10px; margin-left: -13px; }
+.vz.hl span:last-child { font-weight: 600; }
+.fazit { margin: 12px 0 0; font-size: 14.5px; color: var(--muted); }
+.fertig .fazit { color: var(--text); }
+.vier { margin-top: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.vier article { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 3px; padding: 20px; }
+.vier .s { font-family: var(--mono); font-size: 13px; color: var(--accent-text); }
+.vier h3 { font-size: 20px; margin: 6px 0 8px; }
+.vier p { margin: 0; color: var(--muted); font-size: 15px; }
+.einwand { margin-top: 22px; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr); gap: 24px; border-top: 2px solid var(--text); padding-top: 22px; }
+.einwand h3 { font-size: clamp(22px, 2.6vw, 28px); }
+.einwand p { margin: 0 0 12px; max-width: 42em; }
+.tab { margin-top: 24px; overflow-x: auto; border: 1px solid var(--line); border-radius: 3px; background: var(--card); }
+.tab table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14.5px; }
+.tab th, .tab td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tab th { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.tab tr:last-child td { border-bottom: 0; }
+.tab td span { display: block; color: var(--muted); font-size: 13px; }
+.tab td a { color: var(--text); text-decoration: none; }
+.tab td a:hover { color: var(--accent-text); }
+.nr { font-family: var(--mono); color: var(--accent-text); }
+.dat { font-family: var(--mono); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.karten { margin-top: 28px; display: grid; gap: 18px; }
+.karte { background: var(--card); border: 1px solid var(--line); border-radius: 3px; padding: clamp(18px, 2.6vw, 28px); scroll-margin-top: 16px; }
+.k-kopf { display: flex; gap: 14px; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px; }
+.k-kopf h3 { font-size: clamp(19px, 2.2vw, 23px); }
+.k-kopf p { margin: 2px 0 0; font-size: 14px; }
+.k-nr { font-family: var(--mono); font-size: 14px; color: var(--accent-text); }
+.k-raster { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 20px; }
+.k-links { min-width: 0; display: grid; gap: 14px; align-content: start; }
+.anlass { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 0 12px 12px 0; padding: 14px 16px; }
+.anlass .lbl { color: var(--accent-text); }
+.a-text { margin: 0; font-weight: 600; }
+.warum { margin: 8px 0; color: var(--muted); font-size: 15px; }
+.mini p { margin: 0; }
+.mini ul { margin: 0; padding: 0; list-style: none; font-size: 14.5px; }
+.mini li + li { margin-top: 6px; }
+.mini time { font-family: var(--mono); font-size: 13px; color: var(--muted); margin-right: 4px; }
+.mail { font-family: var(--mono); font-size: 13.5px; user-select: all; overflow-wrap: anywhere; }
+.name { font-family: var(--display); font-weight: 500; font-size: 18px; }
+.hinweis { margin-top: 8px !important; font-size: 13.5px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 10px; }
+.nachricht { min-width: 0; background: var(--panel); border-radius: 3px; padding: 16px 18px; }
+.n-kopf { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.n-kopf .lbl { margin: 0; }
+.kopie { font: inherit; font-size: 13.5px; font-weight: 600; height: 34px; padding: 0 12px; border-radius: 25px; border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; }
+.kopie.ok { border-color: var(--accent); color: var(--accent-text); }
+.betreff { margin: 10px 0 8px; font-size: 14.5px; font-weight: 600; }
+.betreff span { font-family: var(--mono); font-weight: 400; font-size: 12px; text-transform: uppercase; color: var(--muted); }
+.nachricht pre { margin: 0; white-space: pre-wrap; font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.schritte { margin-top: 26px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.schritte article { min-width: 0; border-top: 2px solid var(--text); padding-top: 14px; }
+.schritte h3 { font-size: 20px; margin: 4px 0 8px; }
+.schritte p { margin: 0; color: var(--muted); }
+.schluss { margin-top: 34px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px; align-items: start; }
+.schluss .aus p { margin: 0; color: var(--muted); font-size: 15px; }
+.cta { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; background: var(--ink); color: var(--cream); border-radius: 3px; padding: 22px; }
+.cta img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.cta h3 { font-size: 21px; color: var(--cream); margin-bottom: 6px; }
+.cta p { margin: 0 0 14px; color: var(--cream-muted); }
+.fuss { padding-block: 26px; font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--line); }
+@media (max-width: 860px) {
+  .vier { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .k-raster, .vg, .einwand, .schluss { grid-template-columns: minmax(0, 1fr); }
+  .schritte { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .kpis, .vier { grid-template-columns: minmax(0, 1fr); }
+  .vz { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+}
+.tclogo { display: block; height: 44px; margin: 0 0 40px; }
+.tclogo svg { height: 100%; width: auto; }
+h1 em { color: var(--accent); }
+.lbl { letter-spacing: 0.06em; }
+</style>
+
+<section class="hero"><div class="inner">
+  <div class="tclogo" role="img" aria-label="time change"><svg xmlns="http://www.w3.org/2000/svg" id="Logo" viewBox="0 0 423.02 157.82"><defs><style>      .st0 {        fill: #fff;      }    </style></defs><g><path class="st0" d="M150.66,24.99v-7.53h-9.13V3.72h-10.1v13.74h-7.62v7.53h7.62v27.03c.06,1.89.25,3.58.58,5.05.32,1.48.94,2.71,1.86,3.68.91.98,2.18,1.72,3.81,2.22,1.62.5,3.77.75,6.43.75,1.12,0,2.21-.06,3.27-.18,1.07-.12,2.16-.23,3.28-.35v-7.8c-.71.18-1.42.28-2.12.31-.71.03-1.42.04-2.13.04-1.12,0-2.01-.13-2.66-.39-.65-.27-1.14-.67-1.46-1.2-.33-.53-.53-1.18-.62-1.95s-.14-1.68-.14-2.75v-24.46h9.13Z"></path><path class="st0" d="M158.19,17.46v45.82h10.11V17.46h-10.11ZM158.19,0v9.57h10.11V0h-10.11Z"></path><path class="st0" d="M241.72,19.76c-2.69-2.36-6.45-3.54-11.3-3.54-3.36,0-6.17.68-8.42,2.04-2.24,1.36-4.22,3.22-5.93,5.58-1.01-2.6-2.71-4.52-5.1-5.76s-4.98-1.86-7.75-1.86c-1.84,0-3.46.19-4.88.57-1.42.39-2.67.91-3.77,1.56-1.09.65-2.08,1.44-2.96,2.39-.89.94-1.72,1.98-2.49,3.1h-.26v-6.38h-9.57v45.82h10.1v-27.21c0-1.89.28-3.57.84-5.05s1.3-2.72,2.22-3.72c.91-1.01,1.98-1.78,3.19-2.31,1.21-.53,2.47-.8,3.76-.8,3.08,0,5.19.82,6.34,2.44,1.15,1.63,1.73,4.03,1.73,7.22v29.43h10.1v-26.86c0-3.89.77-6.91,2.31-9.03,1.53-2.13,4.01-3.2,7.44-3.2,1.95,0,3.49.3,4.61.89s1.96,1.43,2.53,2.53c.56,1.09.9,2.39,1.02,3.9.11,1.5.17,3.17.17,5v26.77h10.11v-31.64c0-5.55-1.35-9.51-4.04-11.88h0Z"></path><path class="st0" d="M297.29,33.01c-.86-3.22-2.23-6.07-4.12-8.55-1.89-2.48-4.27-4.47-7.14-5.98-2.86-1.51-6.1-2.26-9.7-2.26s-6.5.65-9.22,1.95c-2.72,1.3-5.04,3.06-6.95,5.27-1.93,2.22-3.4,4.79-4.44,7.71-1.03,2.93-1.55,6.01-1.55,9.26,0,3.55.49,6.8,1.47,9.75.97,2.96,2.42,5.5,4.34,7.62,1.92,2.13,4.27,3.78,7.04,4.97,2.78,1.18,5.97,1.77,9.58,1.77,2.48,0,4.85-.34,7.13-1.02,2.27-.68,4.33-1.68,6.16-3.01,1.83-1.33,3.4-2.97,4.7-4.92,1.3-1.95,2.21-4.17,2.74-6.65h-9.57c-.88,2.54-2.23,4.45-4.03,5.72s-4.18,1.9-7.13,1.9c-2.13,0-3.96-.37-5.5-1.11-1.54-.73-2.81-1.72-3.81-2.96-1.01-1.25-1.76-2.69-2.26-4.35-.5-1.65-.75-3.36-.75-5.14h33.67c.42-3.42.2-6.75-.66-9.97h0ZM264.28,36.34c.05-1.72.4-3.31,1.02-4.79s1.44-2.76,2.48-3.85c1.03-1.1,2.27-1.95,3.72-2.57,1.45-.63,3.06-.94,4.83-.94s3.26.35,4.65,1.02c1.39.68,2.57,1.57,3.55,2.66.97,1.1,1.74,2.38,2.3,3.86s.9,3.01,1.02,4.61h-23.57,0Z"></path></g><g><path class="st0" d="M155.76,130.17c-1.92,1.83-4.36,2.75-7.31,2.75-2.19,0-4.05-.46-5.59-1.38-1.53-.91-2.79-2.11-3.76-3.59-.98-1.47-1.69-3.16-2.13-5.05s-.66-3.78-.66-5.67c0-3.49.41-6.31,1.24-8.46.82-2.16,1.86-3.84,3.1-5.06,1.24-1.21,2.6-2.03,4.08-2.48,1.47-.44,2.86-.66,4.16-.66,2.84,0,5.18.72,7.05,2.17,1.86,1.45,2.99,3.59,3.41,6.42h10.1c-.24-2.83-.94-5.28-2.13-7.35-1.18-2.07-2.7-3.78-4.56-5.14s-3.99-2.38-6.38-3.06-4.92-1.02-7.58-1.02c-3.78,0-7.07.64-9.88,1.91-2.81,1.27-5.15,3.01-7.05,5.23-1.89,2.21-3.31,4.83-4.25,7.84s-1.42,6.23-1.42,9.66.49,6.5,1.47,9.39c.97,2.9,2.4,5.4,4.29,7.49,1.89,2.1,4.21,3.75,6.96,4.96,2.75,1.22,5.92,1.82,9.53,1.82,5.91,0,10.65-1.58,14.22-4.74,3.58-3.16,5.84-7.72,6.78-13.69h-10.1c-.48,3.31-1.67,5.88-3.59,7.71h0Z"></path><path class="st0" d="M213.59,96.49c-2.9-2.6-6.86-3.9-11.88-3.9-3.01,0-5.75.7-8.2,2.08-2.45,1.39-4.3,3.12-5.54,5.19h-.17v-23.49h-10.11v63.28h10.11v-27.03c0-1.65.26-3.22.79-4.7.54-1.47,1.27-2.76,2.22-3.85.94-1.09,2.1-1.95,3.46-2.57,1.35-.62,2.89-.93,4.6-.93,3.02,0,5.23.81,6.65,2.43,1.42,1.63,2.19,4.25,2.3,7.85v28.8h10.11v-31.46c0-5.2-1.45-9.1-4.34-11.7h0Z"></path><path class="st0" d="M270.39,132.92h-1.06c-.95,0-1.58-.27-1.91-.8-.32-.53-.48-1.42-.48-2.66v-23.57c0-2.43-.54-4.48-1.6-6.16-1.06-1.69-2.47-3.06-4.21-4.12-1.74-1.07-3.71-1.84-5.89-2.31-2.19-.47-4.4-.71-6.65-.71-2.54,0-5.02.24-7.44.71-2.43.47-4.6,1.3-6.52,2.48s-3.5,2.75-4.74,4.7-1.95,4.4-2.13,7.36h10.11c.23-2.49,1.27-4.32,3.1-5.5s4.16-1.77,7-1.77c1,0,2.07.07,3.19.22s2.14.44,3.06.89c.91.44,1.68,1.07,2.3,1.9s.93,1.89.93,3.19c0,1.48-.37,2.59-1.1,3.32-.74.74-1.75,1.29-3.02,1.64-1.27.36-2.73.61-4.38.76-1.66.15-3.4.4-5.23.75-2.13.24-4.24.58-6.34,1.02-2.1.44-3.99,1.17-5.67,2.17-1.69,1.01-3.05,2.39-4.08,4.17-1.03,1.77-1.55,4.07-1.55,6.91,0,2.25.43,4.21,1.29,5.89.85,1.69,2,3.08,3.45,4.17s3.12,1.92,5.01,2.48,3.87.84,5.94.84c2.71,0,5.54-.44,8.46-1.33,2.92-.88,5.39-2.3,7.4-4.25.41,2.07,1.3,3.51,2.66,4.34,1.36.83,3.07,1.24,5.14,1.24.41,0,.91-.03,1.51-.09.59-.06,1.18-.15,1.77-.26.59-.12,1.16-.25,1.73-.4.56-.15,1.02-.28,1.37-.4v-7c-.53.12-1,.18-1.42.18h0ZM256.83,124.23c0,1.6-.38,2.94-1.15,4.03-.77,1.1-1.73,2-2.88,2.71-1.15.7-2.38,1.21-3.68,1.5-1.3.3-2.51.45-3.63.45-.89,0-1.88-.09-2.97-.27-1.09-.18-2.1-.49-3.01-.93-.92-.44-1.7-1.05-2.35-1.82-.65-.76-.98-1.71-.98-2.83,0-1.3.22-2.41.67-3.33.44-.91,1.05-1.65,1.82-2.21.76-.56,1.65-1.01,2.65-1.33,1.01-.33,2.04-.58,3.11-.76,2.24-.41,4.48-.72,6.73-.93,2.25-.2,4.14-.81,5.67-1.81v7.53Z"></path><path class="st0" d="M313.73,96.49c-2.9-2.6-6.86-3.9-11.88-3.9-3.01,0-5.76.73-8.24,2.17-2.48,1.45-4.49,3.45-6.02,5.99l-.18-.18v-6.74h-9.57v45.82h10.1v-27.03c0-1.65.27-3.22.8-4.7.53-1.47,1.27-2.76,2.21-3.85.95-1.09,2.1-1.95,3.46-2.57s2.89-.93,4.61-.93c3.01,0,5.23.81,6.64,2.43,1.42,1.63,2.19,4.25,2.31,7.85v28.8h10.1v-31.46c0-5.2-1.45-9.1-4.34-11.7Z"></path><path class="st0" d="M360.96,93.83v6.3h-.17c-1.3-2.6-3.16-4.51-5.59-5.72-2.42-1.21-5.08-1.82-7.97-1.82-3.25,0-6.16.62-8.73,1.86s-4.74,2.91-6.52,5.01c-1.77,2.1-3.13,4.54-4.07,7.31-.95,2.78-1.42,5.7-1.42,8.78,0,3.31.38,6.41,1.15,9.3.77,2.9,2,5.45,3.68,7.67,1.68,2.21,3.81,3.96,6.38,5.23,2.57,1.27,5.69,1.9,9.35,1.9,2.84,0,5.48-.71,7.93-2.13,2.45-1.41,4.39-3.39,5.81-5.93h.17v7c0,3.78-.94,6.67-2.83,8.68-1.89,2.01-4.88,3.02-8.95,3.02-1.3,0-2.54-.08-3.72-.23-1.19-.14-2.26-.47-3.24-.97-.97-.5-1.82-1.2-2.53-2.08-.7-.89-1.21-2.04-1.5-3.46h-10.1c.23,2.66,1,4.9,2.3,6.74,1.3,1.83,2.91,3.3,4.83,4.43,1.92,1.12,4.05,1.92,6.38,2.39,2.33.47,4.65.71,6.96.71,7.26,0,12.83-1.7,16.7-5.1,3.87-3.4,5.81-8.55,5.81-15.46v-43.43h-10.11,0ZM360.3,121.53c-.44,1.92-1.15,3.63-2.13,5.14-.97,1.5-2.24,2.72-3.81,3.63-1.56.92-3.47,1.37-5.71,1.37s-3.95-.44-5.45-1.32c-1.51-.89-2.75-2.04-3.73-3.46-.97-1.42-1.7-3.03-2.17-4.83s-.71-3.65-.71-5.54.21-3.8.62-5.72c.42-1.92,1.1-3.63,2.04-5.14.95-1.5,2.19-2.73,3.72-3.67,1.54-.95,3.43-1.42,5.68-1.42s4.06.41,5.62,1.24c1.57.83,2.84,1.95,3.81,3.37.98,1.41,1.7,3.04,2.18,4.87.47,1.83.7,3.72.7,5.67s-.22,3.89-.66,5.81h0Z"></path><path class="st0" d="M422.16,109.39c-.86-3.22-2.23-6.07-4.12-8.56-1.89-2.48-4.27-4.47-7.14-5.98-2.86-1.5-6.1-2.26-9.7-2.26s-6.5.65-9.22,1.95c-2.72,1.3-5.04,3.06-6.96,5.27-1.92,2.22-3.39,4.79-4.43,7.71-1.03,2.93-1.55,6.02-1.55,9.27,0,3.54.49,6.79,1.47,9.74.97,2.96,2.42,5.5,4.34,7.63,1.92,2.12,4.27,3.78,7.04,4.96,2.78,1.18,5.97,1.77,9.57,1.77,2.49,0,4.86-.34,7.14-1.02,2.27-.68,4.33-1.68,6.16-3.01,1.83-1.33,3.39-2.97,4.69-4.92s2.22-4.16,2.75-6.65h-9.57c-.89,2.55-2.23,4.45-4.03,5.72-1.8,1.27-4.18,1.91-7.14,1.91-2.12,0-3.95-.37-5.49-1.11-1.54-.74-2.81-1.73-3.81-2.97-1.01-1.24-1.76-2.69-2.26-4.34-.5-1.66-.75-3.37-.75-5.14h33.67c.42-3.43.19-6.75-.66-9.97ZM389.15,112.71c.05-1.71.39-3.31,1.01-4.79.63-1.47,1.45-2.76,2.49-3.85,1.03-1.09,2.27-1.95,3.72-2.57s3.06-.93,4.83-.93,3.26.34,4.65,1.02c1.39.68,2.57,1.56,3.55,2.66.97,1.09,1.74,2.38,2.3,3.85.56,1.48.9,3.01,1.02,4.61h-23.57,0Z"></path></g><g><polygon class="st0" points="94.71 11.34 74.77 22.6 33.97 45.64 33.97 123.77 16.98 113.87 16.98 55.22 0 64.82 0 45.38 16.98 35.79 54.4 14.66 77.78 1.46 94.71 11.34"></polygon><polygon class="st0" points="94.76 120.7 61.19 139.65 44.21 129.75 44.21 51.59 94.71 23.05 94.71 42.74 61.19 61.52 61.19 120.1 94.71 101.18 94.76 120.7"></polygon></g></svg></div>
+  <p class="from"><img src="data:image/webp;base64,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" alt="Florian Lapiz"><span><b>Florian Lapiz</b>, FL Digital · für Patrick Friess, time change · Stand 15.12.2026</span></p>
+  <h1>20 Firmen, die gerade <em>ein Event brauchen.</em></h1>
+  <p class="lead">Pharma-Launches, Jubiläen, neue Marketingleitungen und eigene Kundenformate in Deutschland, Österreich und der Schweiz. Bei jeder Firma ist in den letzten 60 Tagen etwas passiert, das in den nächsten Monaten ein Event auslöst: <b>11 Zulassungen und Markteinführungen, dazu Jubiläen, Kongresse und Touren.</b> So sieht eine Woche aus, in der das System für time change sucht. Zu jeder Firma stehen hier Anlass mit Quelle, Ansprechperson mit Kontaktdaten und eine fertige Nachricht in deinem Namen.</p>
+  <div class="kpis">
+    <div class="kpi"><b>20</b><span>Firmen mit datiertem Anlass und Quelle, alle selbst geöffnet</span></div>
+    <div class="kpi"><b>20 / 15</b><span>Mailadressen / Mobilnummern der Ansprechpersonen, alle Personen aktuell in der Rolle geprüft</span></div>
+    <div class="kpi"><b>60</b><span>Tage: kein Anlass ist älter</span></div>
+  </div>
+  <div class="hero-cta"><a class="btn" href="https://florianlapiz.de/diagnose" target="_blank" rel="noopener">20 Minuten: so läuft das jede Woche</a><small>Die Logik dahinter steht im <a href="radar/" style="color:inherit">Vertriebsradar</a>.</small></div>
+</div></section>
+
+<section class="sec"><div class="inner">
+  <p class="lbl">Der Unterschied</p>
+  <h2>Dieselbe Firma, zweimal.</h2>
+  <p class="intro">Links steht, was eine Firmendatenbank zu Dr. Falk Pharma liefert, unverändert übernommen. Rechts steht, was daraus auf Karte 03 geworden ist. Den Datensatz links kann jeder kaufen. Den Grund für den Anruf nicht.</p>
+  <div class="vg">
+    <div class="roh"><h3>Aus der Datenbank</h3>
+      <div class="vz"><span class="lbl">Firma</span><span>Dr. Falk Pharma</span></div>
+      <div class="vz"><span class="lbl">Website</span><span>http://www.drfalkpharma.de</span></div>
+      <div class="vz"><span class="lbl">Ort</span><span>Freiburg Im Breisgau, Germany</span></div>
+      <div class="vz"><span class="lbl">Branche</span><span>pharmaceutical manufacturing</span></div>
+      <div class="vz"><span class="lbl">Größe</span><span>399 Profile</span></div>
+      <div class="vz"><span class="lbl">Anlass</span><span class="leer">fehlt</span></div>
+      <div class="vz"><span class="lbl">Ansprechperson</span><span class="leer">fehlt</span></div>
+      <div class="vz"><span class="lbl">Erster Satz</span><span class="leer">fehlt</span></div>
+      <p class="fazit">Du weißt, dass es die Firma gibt. Du weißt nicht, warum du heute anrufen solltest, und nicht, bei wem.</p></div>
+    <div class="fertig"><h3>Auf deiner Karte</h3>
+      <div class="vz"><span class="lbl">Firma</span><span>Dr. Falk Pharma · Freiburg</span></div>
+      <div class="vz hl"><span class="lbl">Anlass · 14.12.2026</span><span>CHMP empfiehlt Zulassung von Yorlivi, EU-Entscheidung im ersten Quartal 2027</span></div>
+      <div class="vz"><span class="lbl">Warum jetzt</span><span>Zwischen Empfehlung und Zulassung liegen rund 67 Tage. In dieser Zeit wird das Launch-Programm geplant.</span></div>
+      <div class="vz"><span class="lbl">Zweiter Anlass</span><span>Symposium „Liver Crosstalk“ der Falk Foundation am 28. und 29.01.2027 in Tübingen, Agentur nicht genannt</span></div>
+      <div class="vz"><span class="lbl">Ansprechperson</span><span>Dr. Alexandra Kukla, Head of Marketing, BU Germany</span></div>
+      <div class="vz"><span class="lbl">Erster Satz</span><span>Mit der CHMP-Empfehlung vom 14.</span></div>
+      <p class="fazit">Du weißt, was dort gerade passiert, wer entscheidet und mit welchem Satz du anfängst. So ist jede der 20 Karten aufgebaut.</p></div>
+  </div>
+</div></section>
+
+<section class="sec sand"><div class="inner">
+  <p class="lbl">Was dahinter steht</p>
+  <h2>Diese 20 Firmen sind eine Woche.</h2>
+  <p class="intro">Was time change davon hat, sind nicht die Adressen. Es sind die Erstgespräche, die daraus entstehen, bevor die Ausschreibung kommt. Wer beim Launch-Meeting oder beim Jubiläum zuerst anruft, schreibt das Briefing mit. Wer auf die Ausschreibung wartet, konkurriert über den Preis.</p>
+  <div class="vier">
+    <article><span class="s">Schritt 1</span><h3>Finden</h3><p>Jede Woche die Firmen in Deutschland, Österreich und der Schweiz mit Zulassung, Launch, Jubiläum, neuer Marketingleitung oder eigenem Kundenformat. Aus Pressemitteilungen, Fachpresse und Behördenmeldungen, mit Datum und Quelle.</p></article>
+    <article><span class="s">Schritt 2</span><h3>Ansprechen</h3><p>Je Anlass eine eigene Nachricht an Marketing, Kommunikation oder Geschäftsführung, über LinkedIn und E-Mail, in deinem Namen.</p></article>
+    <article><span class="s">Schritt 3</span><h3>Nachfassen</h3><p>Wer nicht antwortet, bekommt eine zweite und dritte Nachricht. Wer antwortet, wird sofort angerufen.</p></article>
+    <article><span class="s">Schritt 4</span><h3>Termin übergeben</h3><p>Du bekommst das Erstgespräch in den Kalender, mit Anlass und Verlauf. Du führst nur noch das Gespräch über das Format.</p></article>
+  </div>
+  <div class="einwand">
+    <div><p class="lbl">Die naheliegende Frage</p><h3>„Das macht unser Business Development doch selbst.“</h3></div>
+    <div><p>Eine Liste wie diese kann man selbst bauen. Das Problem ist die Woche danach. Die Anlässe veralten nach 60 Tagen, neue entstehen jede Woche, und die besten stehen in keiner Firmendatenbank: Zulassungen bei der EMA und beim Paul-Ehrlich-Institut, Fachkreisschreiben beim BfArM, Einladungs-PDFs von Händlern. Für diese Liste wurden 150 Pharma- und Medtech-Firmen einzeln durchsucht, dazu fünf Suchen über den ganzen Markt. Daraus kamen 51 Kandidaten, 24 gingen in die Tiefenprüfung, 20 sind übrig. Der Rest war zu alt, ohne Datum oder ohne Bezug zu einem Event.</p>
+    <p>Wer das jede Woche selbst macht, braucht jemanden, der täglich liest, sortiert, den Entscheider sucht, schreibt und nachfasst. Das ist eine volle Stelle neben dem Projektgeschäft. Dein Business Development soll Gespräche führen, nicht recherchieren.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="inner">
+  <p class="lbl">Die Übersicht</p>
+  <h2>20 Anlässe, nach Stärke sortiert</h2>
+  <p class="intro">Oben die Firmen mit Zulassung oder Launch in den nächsten Wochen und die Events mit festem Termin. Weiter unten Firmen, bei denen eine neue Leitung oder ein neues Produkt den Anlass gibt. Ein Klick auf den Namen springt zur Karte.</p>
+  <div class="tab"><table><thead><tr><th>#</th><th>Firma</th><th>Datum</th><th>Anlass</th><th>Ansprechperson</th></tr></thead><tbody><tr><td class="nr">01</td><td><a href="#k-ascendis"><b>Ascendis Pharma (DACH)</b></a><span>München</span></td><td class="dat">10.12.2026</td><td>EU-Zulassung YUVIWEL, erster EU-Launch in Deutschland im ersten Quartal 2027</td><td><b>Regina Kappler Pardo</b><span>Director Marketing Germany &amp; Austria</span></td></tr><tr><td class="nr">02</td><td><a href="#k-revmed"><b>Revolution Medicines Germany</b></a><span>München</span></td><td class="dat">04.12.2026</td><td>RASONQUE seit 04.12. in Deutschland und Österreich verfügbar, erste EU-Länder</td><td><b>Tobias Loy</b><span>Director Marketing Germany</span></td></tr><tr><td class="nr">03</td><td><a href="#k-falk"><b>Dr. Falk Pharma</b></a><span>Freiburg</span></td><td class="dat">14.12.2026</td><td>CHMP empfiehlt Zulassung von Yorlivi, EU-Entscheidung im ersten Quartal 2027</td><td><b>Dr. Alexandra Kukla</b><span>Head of Marketing</span></td></tr><tr><td class="nr">04</td><td><a href="#k-alexion"><b>Alexion Pharma Germany</b></a><span>München</span></td><td class="dat">16.11.2026</td><td>EU-Zulassung Klygefa bei Myasthenia gravis, in Deutschland ab Januar 2027</td><td><b>Andrea Passalacqua</b><span>Geschäftsführer</span></td></tr><tr><td class="nr">05</td><td><a href="#k-incyte"><b>Incyte Biosciences Germany</b></a><span>München</span></td><td class="dat">16.11.2026</td><td>EU-Zulassung Povofortay bei Hidradenitis suppurativa</td><td><b>Philipp Zeitler</b><span>Executive Director</span></td></tr><tr><td class="nr">06</td><td><a href="#k-berlinchemie"><b>Berlin-Chemie Menarini</b></a><span>Berlin</span></td><td class="dat">18.11.2026</td><td>Markteinführung der Cholesterinsenker Ubeslo und Evlarco in Deutschland</td><td><b>Dr. Claudia Jentzsch</b><span>Head of Marketing</span></td></tr><tr><td class="nr">07</td><td><a href="#k-gtue"><b>GTÜ Gesellschaft für Technische Überwachung</b></a><span>Stuttgart</span></td><td class="dat">11.11.2026</td><td>50 Jahre GTÜ, Jubiläumsjahr läuft, Bundeskongress 24. bis 26.09.2027</td><td><b>Frank Reichert</b><span>Leiter Unternehmenskommunikation</span></td></tr><tr><td class="nr">08</td><td><a href="#k-sonepar"><b>Sonepar Deutschland</b></a><span>Düsseldorf</span></td><td class="dat">09.12.2026</td><td>Partnertreffs 2027 in Augsburg, Bochum und Hannover statt Messereihe</td><td><b>Bernhard Köthenbürger</b><span>Direktor Marketing Sonepar Deutschland</span></td></tr><tr><td class="nr">09</td><td><a href="#k-rosier"><b>ROSIER-Gruppe</b></a><span>Menden</span></td><td class="dat">01.12.2026</td><td>Übernahme von sieben Mercedes-Benz-Betrieben in Hannover, 100-Jahr-Feier am 27.02.2027</td><td><b>Ingo Spiekermann</b><span>Leiter Marketing</span></td></tr><tr><td class="nr">10</td><td><a href="#k-bluechip"><b>bluechip Computer AG</b></a><span>Meuselwitz</span></td><td class="dat">29.11.2026</td><td>35 Jahre bluechip, große Jubiläumsfeier am 03.07.2027 für Kunden, Partner und Mitarbeiter</td><td><b>Sven Buchheim</b><span>Vorstand Vertrieb &amp; Marketing</span></td></tr><tr><td class="nr">11</td><td><a href="#k-vierol"><b>VIEROL AG</b></a><span>Oldenburg</span></td><td class="dat">23.11.2026</td><td>Neue Academy in Rastede eröffnet, 50-Jahr-Feier im Februar 2027</td><td><b>Ibrahim Chahrour</b><span>Leiter Marketing und Produktmanagement</span></td></tr><tr><td class="nr">12</td><td><a href="#k-kavo"><b>KaVo Dental</b></a><span>Biberach</span></td><td class="dat">19.11.2026</td><td>Eigene IDS-Preshow auf dem KaVo Campus vom 4. bis 6. März 2027</td><td><b>Isabel Ott</b><span>Vice President Marketing</span></td></tr><tr><td class="nr">13</td><td><a href="#k-rotkaeppchen"><b>Rotkäppchen-Mumm</b></a><span>Freyburg (Unstrut)</span></td><td class="dat">01.12.2026</td><td>Neu geschaffene Position Chief Marketing Officer, Monica Rauch seit 01.12.</td><td><b>Monica Rauch</b><span>Chief Marketing Officer</span></td></tr><tr><td class="nr">14</td><td><a href="#k-stallergenes"><b>Stallergenes Greer (Deutschland)</b></a><span>Kamp-Lintfort</span></td><td class="dat">27.11.2026</td><td>PEI erweitert zwei Staloral-Therapien auf Kinder ab 5 Jahren</td><td><b>Zeynep Graham</b><span>Marketing Director Germany &amp; Austria</span></td></tr><tr><td class="nr">15</td><td><a href="#k-novocure"><b>Novocure</b></a><span>Baar (CH), Deutschland: München</span></td><td class="dat">05.12.2026</td><td>Optune Pax nach CE-Kennzeichnung in Deutschland eingeführt</td><td><b>Ulrike Fechtner</b><span>Head of Marketing Germany</span></td></tr><tr><td class="nr">16</td><td><a href="#k-msd_de"><b>MSD Sharp &amp; Dohme</b></a><span>München</span></td><td class="dat">02.11.2026</td><td>EU-Zulassung KEYTRUDA plus Enfortumab Vedotin beim muskelinvasiven Blasenkarzinom</td><td><b>Dr. Verena Rickert</b><span>Marketing Director Oncology</span></td></tr><tr><td class="nr">17</td><td><a href="#k-nobel"><b>Nobel Biocare</b></a><span>Kloten (CH), DACH: Stuttgart</span></td><td class="dat">05.11.2026</td><td>Europäische Markteinführung des Versah-Portfolios</td><td><b>Stefan Lieb</b><span>Regional Director DACH</span></td></tr><tr><td class="nr">18</td><td><a href="#k-stada"><b>STADA Arzneimittel</b></a><span>Bad Vilbel</span></td><td class="dat">24.11.2026</td><td>Tafamidis-Kapseln gegen erbliche Herzerkrankung in Deutschland eingeführt</td><td><b>Dr. Martin Spatz</b><span>General Manager Austria &amp; Head of Specialty Business Germany</span></td></tr><tr><td class="nr">19</td><td><a href="#k-scheurich"><b>Scheurich-Group</b></a><span>Kleinheubach</span></td><td class="dat">04.12.2026</td><td>Neu geschaffene Marketingleitung, Vera Nißl seit 01.11. Director Marketing</td><td><b>Vera Nißl</b><span>Director Marketing</span></td></tr><tr><td class="nr">20</td><td><a href="#k-hager"><b>Hager Group</b></a><span>Blieskastel</span></td><td class="dat">07.12.2026</td><td>Neue weltweite Leitung Marketing und Vertrieb ab 01.01.2027, neue Schalterserie</td><td><b>Stefan Frevel</b><span>Geschäftsführer Marketing und Vertrieb Deutschland</span></td></tr></tbody></table></div>
+  <div class="karten">
+<article class="karte" id="k-ascendis">
+  <header class="k-kopf"><span class="k-nr">01</span><div><h3>Ascendis Pharma (DACH)</h3><p class="muted">München · Pharma, seltene Erkrankungen</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 10.12.2026</p><p class="a-text">EU-Zulassung von YUVIWEL bei Achondroplasie. Deutschland ist das erste EU-Land, der Marktstart ist für das erste Quartal 2027 geplant.</p><p class="warum">Ein Erstlaunch mit kleinem DACH-Team und knappem Vorlauf: Launch-Meeting, Advisory Boards und Fachformate müssen jetzt stehen.</p><a href="https://investors.ascendispharma.com/news-releases/news-release-details/european-commission-approves-yuviwelr-navepegritide-treatment" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>16.10.2026</time> Ascendis meldete eine positive CHMP-Empfehlung für Navepegritid zur Behandlung von Kindern mit Achondroplasie. <a href="https://investors.ascendispharma.com/news-releases/news-release-details/once-weekly-transconr-cnp-navepegritide-receives-positive-chmp" target="_blank" rel="noopener">Quelle</a></li><li><time>06.11.2026</time> Ascendis meldete eine positive COMP-Stellungnahme zum Orphan-Drug-Status von Navepegritid und stellte bei Zulassung zehn Jahre Marktexklusivität in der EU in Aussicht. <a href="https://investors.ascendispharma.com/static-files/fda12c67-02eb-469b-8b7e-2a8238e4559c" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Regina Kappler Pardo</p><p class="muted">Director Marketing Germany &amp; Austria</p><p><a href="https://www.linkedin.com/in/reginakappler" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">rkp@ascendispharma.com</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+34 610 29 67 35</span> <span class="muted">mobil, spanische Vorwahl, vermutlich privat. Vor dem Anruf über LinkedIn gegenprüfen</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-ascendis">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> yuviwel in deutschland</p>
+      <pre id="m-ascendis">Guten Tag Regina Kappler Pardo,
+
+mit der EU-Zulassung vom 10. Dezember ist Deutschland das erste Land, in dem YUVIWEL startet, und das schon im ersten Quartal. Für ein Team in Ihrer Größe heißt das: Launch-Meeting, Advisory Board und erste Fachformate fallen in dieselben acht Wochen. Wir planen solche Formate nach FSA- und AKG-Kodex, von der Einladungslogik bis zur Dokumentation. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-revmed">
+  <header class="k-kopf"><span class="k-nr">02</span><div><h3>Revolution Medicines Germany</h3><p class="muted">München · Onkologie, Biotech</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 04.12.2026</p><p class="a-text">RASONQUE (Daraxonrasib) ist nach der EU-Zulassung vom 16.11. seit dem 04.12. in Deutschland und Österreich verfügbar, als erste EU-Länder.</p><p class="warum">Neue Landesgesellschaft, erstes Produkt, Launch bisher nur über Webinare. Präsenzformate für Onkologen fehlen noch.</p><a href="https://ir.revmed.com/news-releases/news-release-details/revolution-medicines-announces-availability-rasonquer/" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>30.11.2026</time> In einem Fachkreisschreiben informierte Revolution Medicines Germany über die zunächst vorgesehene Versorgung mit US-Packungen und erwartete deutschsprachige EU-Packungen ab Mitte 2027. <a href="https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Zulassung/amInformationen/Lieferengpaesse/informationsbrief_rasonque.pdf?__blob=publicationFile" target="_blank" rel="noopener">Quelle</a></li><li><time>01.12.2026</time> Das Unternehmen führte ein dreimal ausgestrahltes Online-Launch-Webinar zu Daraxonrasib für medizinische Fachkreise durch. <a href="https://streamed-up.com/live/daraxonrasib-beim-metastasierten-adenokarzinom-des-pankreas" target="_blank" rel="noopener">Quelle</a></li><li><time>15.12.2026</time> Ein weiteres Launch-Webinar zu Daraxonrasib ist für medizinische Fachkreise mit drei Online-Ausstrahlungen angesetzt. <a href="https://streamed-up.com/live/daraxonrasib-beim-metastasierten-adenokarzinom-des-pankreas-6" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Tobias Loy</p><p class="muted">Director Marketing Germany</p><p><a href="https://www.linkedin.com/in/t-loy" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">tloy@revmed.com</span> <span class="muted">(geprüft)</span></p><p><span class="muted">Mobilnummer noch offen</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-revmed">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> rasonque nach den webinaren</p>
+      <pre id="m-revmed">Guten Tag Tobias Loy,
+
+RASONQUE ist seit dem 4. Dezember in Deutschland verfügbar, und die Launch-Webinare laufen. Der nächste Schritt sind meist Formate, bei denen Onkologen sich treffen: regionale Fachrunden, ein Expertenboard, ein Symposium. Wir planen das nach FSA- und AKG-Kodex, von München aus, auch wenn Ihr Team in Deutschland noch klein ist. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-falk">
+  <header class="k-kopf"><span class="k-nr">03</span><div><h3>Dr. Falk Pharma</h3><p class="muted">Freiburg · Pharma, Gastroenterologie</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 14.12.2026</p><p class="a-text">Positive CHMP-Empfehlung für Yorlivi (Norucholsäure) bei primär sklerosierender Cholangitis. Die EU-Entscheidung wird im ersten Quartal 2027 erwartet.</p><p class="warum">Zwischen Empfehlung und Zulassung liegen rund 67 Tage. In dieser Zeit wird das Launch-Programm geplant.</p><a href="https://drfalkpharma.com/en/newsroom/detail/chmp-recommends-approval-of-dr-falk-pharmas-norucholic-acid" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>11.12.2026</time> Dr. Falk Pharma berichtete vom Richtfest für das Corum in Freiburg am 4. Dezember; die Eröffnung des Gebäudes und der Einzug sind für Herbst 2027 vorgesehen. <a href="https://de.drfalkpharma.com/de/newsroom/detail/richtfest-fuer-das-corum-in-freiburg-gefeiert" target="_blank" rel="noopener">Quelle</a></li><li><time>17.11.2026</time> Das Unternehmen kündigte für den 3. Dezember eine eigene Online-Fortbildung zu praxisrelevanten Themen der Kindergastroenterologie an. <a href="https://de.drfalkpharma.com/de/newsroom/detail/rund-um-den-kinderbauch-relevantes-fuer-die-praxis/" target="_blank" rel="noopener">Quelle</a></li><li><time>19.10.2026</time> Falk Gastro Info kündigte das hepatologische Falk-Foundation-Symposium „Liver Crosstalk“ für den 28. und 29. Januar 2027 in Tübingen an. <a href="https://wurth.hr/falk-gastro-info-10-2026/" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Dr. Alexandra Kukla</p><p class="muted">Head of Marketing, BU Germany</p><p><a href="https://www.linkedin.com/in/alexandra-kukla-43574211a" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">kukla@drfalkpharma.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 1590 0441148</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-falk">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> yorlivi und psc</p>
+      <pre id="m-falk">Guten Tag Alexandra Kukla,
+
+mit der CHMP-Empfehlung vom 14. Dezember kann Yorlivi im ersten Quartal das erste zugelassene Präparat in der PSC werden. Die Hepatologen kennen Sie über die Falk Foundation. Für den Launch in Deutschland braucht es oft zusätzlich eigene Formate der BU, etwa regionale Fachrunden oder ein Launch-Meeting für den Außendienst. Wir planen beides nach FSA- und AKG-Kodex. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-alexion">
+  <header class="k-kopf"><span class="k-nr">04</span><div><h3>Alexion Pharma Germany</h3><p class="muted">München · Pharma, seltene Erkrankungen (AstraZeneca)</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 16.11.2026</p><p class="a-text">EU-Zulassung von Klygefa (Gefurulimab) bei generalisierter Myasthenia gravis. Verfügbarkeit in Deutschland ab Januar 2027.</p><p class="warum">Dritter Wirkstoff im selben Feld: Die Neurologen kennen Alexion, das Launch-Format muss den Unterschied zeigen.</p><a href="https://www.astrazeneca.com/media-centre/press-releases/2026/klygefa-gefurulimab-approved-in-the-EU.html" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>05.11.2026</time> Alexion lud beim DGN-Kongress in Berlin zu einem Symposium über seltene neurologische Erkrankungen ein. <a href="https://alexion.de/fachkreise/veranstaltungen/congresses_neuro/2026/261104_dgn" target="_blank" rel="noopener">Quelle</a></li><li><time>09.12.2026</time> Alexion veranstaltete das virtuelle Fachformat NeuroWissen digital zu aktuellen Themen rund um Myasthenia gravis. <a href="https://alexion.de/fachkreise/veranstaltungen/neurowissen-digital-2026" target="_blank" rel="noopener">Quelle</a></li><li><time>11.12.2026</time> Alexion gestaltete beim Neurologie Refresher in Hamburg ein Symposium zu aktuellen Myasthenie-Therapien. <a href="https://www.fomf.de/content/neurologie-refresher-hamburg-111226" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Andrea Passalacqua</p><p class="muted">Geschäftsführer, VP und General Manager Germany</p><p><a href="https://www.linkedin.com/in/andreapassalacqua" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">andrea.passalacqua@astrazeneca.com</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+41 79 242 59 82</span> <span class="muted">mobil, Schweizer Vorwahl, passt zum Wohnort laut Profil</span></p><p class="hinweis">Fachlich zuständig: Susann Lieberuks, Associate Director Marketing Neurology.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-alexion">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> klygefa ab januar</p>
+      <pre id="m-alexion">Guten Tag Andrea Passalacqua,
+
+Klygefa kommt im Januar nach Deutschland, und Ihre Neurologen kennen Alexion bereits aus zwei Präparaten in der Myasthenie. Ein Launch an bekannte Zielgruppen braucht ein Format, das den Unterschied in einer Stunde erlebbar macht, ohne dass es nach Werbung aussieht. Wir planen solche Fachformate nach FSA- und AKG-Kodex. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-incyte">
+  <header class="k-kopf"><span class="k-nr">05</span><div><h3>Incyte Biosciences Germany</h3><p class="muted">München · Pharma, Dermatologie</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 16.11.2026</p><p class="a-text">EU-Zulassung von Povofortay (Povorcitinib) als erste einmal tägliche orale Therapie bei mittelschwerer bis schwerer Hidradenitis suppurativa.</p><p class="warum">Neue Indikation für Incyte in Deutschland: Dermatologen sind eine neue Zielgruppe, die erst erreicht werden muss.</p><a href="https://www.finanznachrichten.de/nachrichten-2026-11/70146858-incyte-povofortay-povorcitinib-approved-in-europe-as-the-first-once-daily-oral-treatment-for-adults-with-moderate-to-severe-hidradenitis-suppurativ-004.htm" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Philipp Zeitler</p><p class="muted">Executive Director, Strategic Head Inflammation and Autoimmunity Germany</p><p><a href="https://www.linkedin.com/in/philipp-zeitler-66526516a" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">pzeitler@incyte.com</span> <span class="muted">(geprüft)</span></p><p><span class="muted">Mobilnummer noch offen</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-incyte">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> povofortay und die dermatologen</p>
+      <pre id="m-incyte">Guten Tag Philipp Zeitler,
+
+mit der EU-Zulassung von Povofortay kommt Incyte in Deutschland zu den Dermatologen, einer Fachgruppe, die Sie bisher kaum ansprechen. Der erste Eindruck entsteht dort meist auf Fachrunden und Kongress-Symposien. Wir planen solche Formate nach FSA- und AKG-Kodex, von Einladung bis Nachbereitung. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-berlinchemie">
+  <header class="k-kopf"><span class="k-nr">06</span><div><h3>Berlin-Chemie Menarini</h3><p class="muted">Berlin · Pharma, Herz-Kreislauf (Menarini)</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 18.11.2026</p><p class="a-text">Markteinführung von Obicetrapib in Deutschland als Ubeslo und als Kombination mit Ezetimib (Evlarco).</p><p class="warum">Der Launch läuft bisher über Webinare und den 1. Lipid-Talk im Januar. Präsenzformate für Hausärzte und Kardiologen sind der nächste Schritt.</p><a href="https://www.ad-hoc-news.de/wissenschaft/ubeslo-und-evalarco-neue-cholesterinmittel-mit-10-mg-obicetrapib-taeglich/70532499" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>06.11.2026</time> Es wurde über Pläne für ein neues Logistikzentrum von Berlin-Chemie in Halbe berichtet; eine Eröffnung hat noch nicht stattgefunden. <a href="https://www.morgenpost.de/berlin/article413604045/berlin-chemie-mit-millionenprojekt-in-brandenburg-die-details-zum-bauvorhaben.html" target="_blank" rel="noopener">Quelle</a></li><li><time>08.12.2026</time> Für diesen Tag war die digitale ärztliche Fortbildung „Neue Wege, neue Ziele?!“ zur Lipidtherapie und neuen oralen Therapieoptionen angekündigt. <a href="https://www.berliner-akademie.de/events/neuewegeneueziele_08_12_2026" target="_blank" rel="noopener">Quelle</a></li><li><time>12.12.2026</time> Berlin-Chemie kündigte für diesen Tag das Live-Webinar „Fett im Fokus“ zu Lipidmanagement und neuen LDL-senkenden Therapieansätzen an. <a href="https://www.lipid-liga.de/wp-content/uploads/2026/11/prog_121226_online_18315.pdf" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Dr. Claudia Jentzsch</p><p class="muted">Head of Marketing</p><p><a href="https://www.linkedin.com/in/claudia-jentzsch-phd-42a5741b7" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">cjentzsch@berlin-chemie.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 177 4645810</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-berlinchemie">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> ubeslo nach den webinaren</p>
+      <pre id="m-berlinchemie">Guten Tag Claudia Jentzsch,
+
+Ubeslo und Evlarco sind in Deutschland gestartet, und die Fortbildungen dazu laufen online. Bei einer Wirkstoffklasse, die Hausärzte noch nicht kennen, wirken Präsenzformate oft stärker: regionale Lipid-Runden, ein Launch-Meeting für den Außendienst, ein Symposium. Wir planen das nach FSA- und AKG-Kodex, mit einem Team in Berlin. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-gtue">
+  <header class="k-kopf"><span class="k-nr">07</span><div><h3>GTÜ Gesellschaft für Technische Überwachung</h3><p class="muted">Stuttgart · Prüforganisation</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 11.11.2026</p><p class="a-text">Jubiläumsjahr ab 28.11.2026 zum 50. Geburtstag. Höhepunkt ist der Bundeskongress vom 24. bis 26.09.2027 in Stuttgart.</p><p class="warum">Ein dreitägiger Kongress mit Partnern aus ganz Deutschland, angekündigt ohne genannte Agentur. Neun Monate Vorlauf sind knapp.</p><a href="https://www.gtue.de/news/50-jahre-gtue/50-jahre-gtue-ein-jubilaeumsjahr-voller-geschichten-und-perspektiven" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Frank Reichert</p><p class="muted">Leiter Unternehmenskommunikation</p><p><a href="https://www.linkedin.com/in/frank-reichert-730a85b" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">frank.reichert@gtue.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 176 72600044</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-gtue">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> bundeskongress zum 50.</p>
+      <pre id="m-gtue">Guten Tag Frank Reichert,
+
+der Bundeskongress im September ist der Höhepunkt Ihres Jubiläumsjahres, mit Partnern aus ganz Deutschland drei Tage in Stuttgart. Bei solchen Formaten entscheidet sich in den ersten zwei Monaten, ob am Ende ein Kongress steht oder ein Erlebnis, über das die Partner sprechen. Wir planen Kongresse und Jubiläen dieser Größe von Anfang bis Ende, Konzept, Ablauf und Technik aus einer Hand. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-sonepar">
+  <header class="k-kopf"><span class="k-nr">08</span><div><h3>Sonepar Deutschland</h3><p class="muted">Düsseldorf · Elektrogroßhandel</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 09.12.2026</p><p class="a-text">Nach dem Ende der Messereihe Trend + Technik kündigt Sonepar Partnertreffs 2027 an: 5. bis 6.03. Augsburg, 23. bis 24.04. Bochum, 28. bis 29.05. Hannover.</p><p class="warum">Neues Format, drei Städte, der erste Termin in elf Wochen. Keine Agentur genannt.</p><a href="https://www.sonepar.de/c/ueber-uns/presse/presseinformationen/sonepar-partnertreffs-2027" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Bernhard Köthenbürger</p><p class="muted">Direktor Marketing Sonepar Deutschland</p><p><a href="https://www.linkedin.com/in/bkoethenbuerger" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">bernhard.koethenbuerger@sonepar.de</span> <span class="muted">(Domain nimmt jede Adresse an, Zustellung nicht garantiert)</span></p><p><span class="mail">+491714998214</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-sonepar">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> partnertreffs in drei städten</p>
+      <pre id="m-sonepar">Guten Tag Bernhard Köthenbürger,
+
+mit den Partnertreffs 2027 starten Sie ein neues Format nach der Trend + Technik, in drei Städten und der erste Termin schon im März in Augsburg. Bei einer Tour entscheidet der Aufbau des ersten Standorts, wie viel Aufwand die beiden anderen kosten. Wir planen Touren dieser Art als Baukasten, der in jeder Halle gleich gut funktioniert, mit Teams in München, Köln und Hamburg. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-rosier">
+  <header class="k-kopf"><span class="k-nr">09</span><div><h3>ROSIER-Gruppe</h3><p class="muted">Menden · Autohandel</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 01.12.2026</p><p class="a-text">ROSIER übernimmt seit 01.12. sieben Mercedes-Benz-Betriebe in Hannover und Umgebung. Am 27.02.2027 feiert die Gruppe 100 Jahre in Menden.</p><p class="warum">Zwei Anlässe in drei Monaten: Jubiläum und neue Kunden in Hannover, die ROSIER noch nicht kennen.</p><a href="https://www.rosier.de/unternehmen/mercedes-benz-niederlassung-hannover-gehoert-zu-rosier/" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Ingo Spiekermann</p><p class="muted">Leiter Marketing</p><p><a href="https://www.linkedin.com/in/ingo-spiekermann-098826276" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">ingo.spiekermann@rosier.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 175 08899805</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-rosier">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> hannover und das jubiläum</p>
+      <pre id="m-rosier">Guten Tag Ingo Spiekermann,
+
+seit dem 1. Dezember gehören die sieben Mercedes-Benz-Betriebe in Hannover zu ROSIER, und im Februar feiern Sie 100 Jahre in Menden. Die Kunden in Hannover kennen den Namen ROSIER noch nicht. Ein Willkommensformat dort, das an das Jubiläum anknüpft, schafft beides auf einmal. Wir planen solche Formate für Marken und Händler, mit Teams in Köln und Hamburg. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-bluechip">
+  <header class="k-kopf"><span class="k-nr">10</span><div><h3>bluechip Computer AG</h3><p class="muted">Meuselwitz · IT-Hersteller</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 29.11.2026</p><p class="a-text">bluechip kündigt eine öffentliche Feier zum 35-jährigen Bestehen am 03.07.2027 in Meuselwitz an, für Beschäftigte, Kunden, Lieferanten und Gäste.</p><p class="warum">Ein Tag für mehrere Zielgruppen gleichzeitig, mit Tag der offenen Tür. Keine Agentur genannt.</p><a href="https://www.bluechip.de/blog/01a22c9a4106738d9efa3cdb643d7765" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>09.12.2026</time> bluechip berichtete über seinen Partnerstammtisch vom 03.12.2026 in Meuselwitz, bei dem Fachhandels- und Systemhauspartner über IT-Neuheiten und die Cloud-Roadmap sprachen. <a href="https://www.bluechip.de/blog/bluechip-partnerstammtisch-2026-ein-gelungener-jahresabschluss-im-videorueckblick" target="_blank" rel="noopener">Quelle</a></li><li><time>30.10.2026</time> bluechip stellte die in Deutschland gefertigten Servermodelle SERVERline T30350r und T40335r vor; beide waren laut Unternehmensmeldung sofort erhältlich. <a href="https://www.pressebox.de/pressemitteilung/bluechip-computer-ag/neue-server-fr-edge-und-office-it-bluechip-erweitert-serverline-portfolio/boxid/1318741" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Sven Buchheim</p><p class="muted">Vorstand Vertrieb &amp; Marketing</p><p><a href="https://www.linkedin.com/in/sven-buchheim-a3206b6b" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">sbuchheim@bluechip.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+4916096308355</span> <span class="muted">mobil</span></p><p class="hinweis">Operativ: Amrei Bär, Leiterin Marketing.</p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-bluechip">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> 3. juli in meuselwitz</p>
+      <pre id="m-bluechip">Guten Tag Sven Buchheim,
+
+am 3. Juli feiern Sie 35 Jahre mit Mitarbeitenden, Fachhandelspartnern, Lieferanten und der Region an einem Tag. Die Kunst ist, dass sich jede dieser Gruppen gemeint fühlt, und die Partner etwas mitnehmen, das den Vertrieb stützt. Wir bauen solche Jubiläen als ein Fest mit mehreren Wegen durch den Tag, mit Teams in Dresden und Rudolstadt in der Nähe. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-vierol">
+  <header class="k-kopf"><span class="k-nr">11</span><div><h3>VIEROL AG</h3><p class="muted">Oldenburg · Kfz-Ersatzteile</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 23.11.2026</p><p class="a-text">VIEROL eröffnet am 20.11. die neue Academy in Rastede als Schulungs- und Veranstaltungsort. Im Februar 2027 folgen zwei Jubiläumsabende zum 50-jährigen Bestehen.</p><p class="warum">Neuer eigener Veranstaltungsort plus Jubiläum: Der Raum muss jetzt mit Formaten gefüllt werden.</p><a href="https://www.vierol.de/news/vierol-eroeffnet-neue-academy-in-rastede" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>12.02.2027</time> Für diesen Tag ist ein weiterer Jubiläumsabend in der VIEROL-Zentrale in Oldenburg angekündigt; das Anmeldeformular enthält ein Feld für die Firma. <a href="https://www.vierol.de/50-jahre-jubilaeum" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Ibrahim Chahrour</p><p class="muted">Leiter Marketing und Produktmanagement</p><p><a href="https://www.linkedin.com/in/ibrahim-chahrour" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">chahrour@vierol.de</span> <span class="muted">(Domain nimmt jede Adresse an, Zustellung nicht garantiert)</span></p><p><span class="muted">Mobilnummer noch offen</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-vierol">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> academy rastede</p>
+      <pre id="m-vierol">Guten Tag Ibrahim Chahrour,
+
+mit der Academy in Rastede haben Sie seit November einen eigenen Ort für Werkstätten und Handel, und im Februar feiern Sie 50 Jahre. Ein eigener Raum wirkt erst, wenn dort regelmäßig etwas passiert, auf das sich Kunden freuen. Wir entwickeln dafür Jahresprogramme, die Schulung und Erlebnis verbinden. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-kavo">
+  <header class="k-kopf"><span class="k-nr">12</span><div><h3>KaVo Dental</h3><p class="muted">Biberach · Dentaltechnik</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 19.11.2026</p><p class="a-text">KaVo lädt mit KALADENT zur IDS-Preshow vom 4. bis 6. März 2027 auf dem KaVo Campus in Biberach, mit Produktpräsentationen und Werksbesuch.</p><p class="warum">Eigenes Kundenformat vor der Leitmesse, Besucher aus Deutschland und der Schweiz. Keine Agentur genannt.</p><a href="https://www.kaladent.ch/wp-content/uploads/2026/11/KaVo_IDS_Einladung_27_WEB.pdf" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>16.10.2026</time> Am 16. und 17. Oktober war für die KaVo-Kundenroadshow ein mobiler Showroom mit Produktvorführungen in Tulbingerkogel, Österreich, angekündigt. <a href="https://www.kavo.com/de-at/aktuelles-events/kavo-truck-roadshow-2026" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Isabel Ott</p><p class="muted">Vice President Marketing</p><p><a href="https://www.linkedin.com/in/isabel-ott-77928184" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">isabel.ott@kavo.com</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+4916288315933</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-kavo">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> ids-preshow in biberach</p>
+      <pre id="m-kavo">Guten Tag Isabel Ott,
+
+Ihre IDS-Preshow im März holt Zahnärzte und Händler aus Deutschland und der Schweiz auf den Campus nach Biberach, zwei Wochen vor der Messe. Die Gäste sehen danach auf der IDS dieselben Produkte noch einmal. Was sie in Biberach erleben, entscheidet, ob sie dort zuerst zu Ihnen gehen. Wir bauen Kundenreisen dieser Art, inklusive Anreise und Werksführung. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-rotkaeppchen">
+  <header class="k-kopf"><span class="k-nr">13</span><div><h3>Rotkäppchen-Mumm</h3><p class="muted">Freyburg (Unstrut) · Sekt, Wein, Spirituosen</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 01.12.2026</p><p class="a-text">Monica Rauch übernimmt die neu geschaffene Position Chief Marketing Officer der Gruppe. Dazu zwei Markenneuheiten: Sprizzerò-Relaunch und Doppio Passo 0,0 % ab Januar.</p><p class="warum">Eine neue CMO setzt in den ersten 100 Tagen eigene Akzente. Markenerlebnisse gehören bei Sekt dazu.</p><a href="https://www.rotkaeppchen-mumm.de/presse/pressemeldungen/rotkaeppchen-mumm-gewinnt-monica-rauch-als-cmo" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>23.11.2026</time> Für den 1. Januar 2027 kündigte Rotkäppchen-Mumm die Markteinführung der alkoholfreien Doppio Passo Alternativa 0.0 % in einer 0,25-Liter-Kleinflasche an. <a href="https://www.rotkaeppchen-mumm.de/presse/pressemeldungen/neue-kleinflasche-doppio-passo-alternativa-00-fuer-den-spontanen-genuss/" target="_blank" rel="noopener">Quelle</a></li><li><time>10.11.2026</time> Sprizzerò kündigte einen Markenrelaunch und die neue Sorte Limone Spritz mit Markteinführung in Deutschland ab November 2026 an. <a href="https://www.rotkaeppchen-mumm.de/presse/pressemeldungen/klassiker-sprizzero-praesentiert-neuen-retro-look-und-trendsorte-limone-spritz" target="_blank" rel="noopener">Quelle</a></li><li><time>26.11.2026</time> Echter Nordhäuser stellte mit Edition No. 11 einen limitierten fassgelagerten Weinbrand vor. <a href="https://www.rotkaeppchen-mumm.de/presse/pressemeldungen/erster-fassgelagerter-weinbrand-in-limitierter-auflage/" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Monica Rauch</p><p class="muted">Chief Marketing Officer</p><p><a href="https://www.linkedin.com/in/monica-rauch-8647566b" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">monica.rauch@rotkaeppchen-mumm.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 173 8615656</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-rotkaeppchen">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> die ersten 100 tage</p>
+      <pre id="m-rotkaeppchen">Guten Tag Monica Rauch,
+
+Glückwunsch zur neuen Rolle. Mit dem Sprizzerò-Relaunch und Doppio Passo 0,0 % im Januar kommen gleich zwei Markenthemen auf Sie zu. Bei Getränkemarken bleibt oft das Erlebnis hängen, nicht die Kampagne: ein Launch für den Handel, ein Abend für die Gastronomie, ein Auftritt beim Sekttag. Wir bauen solche Markenerlebnisse. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-stallergenes">
+  <header class="k-kopf"><span class="k-nr">14</span><div><h3>Stallergenes Greer (Deutschland)</h3><p class="muted">Kamp-Lintfort · Pharma, Allergologie</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 27.11.2026</p><p class="a-text">Das Paul-Ehrlich-Institut erweitert die Zulassung von Staloral Birke und Staloral Birke/Erle/Hasel in Deutschland auf Kinder und Jugendliche von 5 bis 17 Jahren.</p><p class="warum">Neue Zielgruppe Kinderärzte und Pädiatrie-Allergologen, vor der nächsten Pollensaison.</p><a href="https://www.pharmaceutical-technology.com/news/german-pei-two-stallergenes-allergy-paediatric-use/" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>13.11.2026</time> Bei der AGPAS-Jahrestagung am 13. und 14. November in Wien stand ein Symposium der Stallergenes GmbH zur Allergen-Immuntherapie bei Kindern und Jugendlichen auf dem Programm. <a href="https://fortbildungsportal.org/wp-content/uploads/AGJ26_vorlaeufiges-Programm-Jahrestagung_Webversion.pdf" target="_blank" rel="noopener">Quelle</a></li><li><time>11.11.2026</time> Stallergenes lud zum Online-Webinar „Allergologie Pro“ über Qualität, Quantität und klinische Schnittstellen der Allergen-Immuntherapie ein. <a href="https://www.stallergenesgreer.de/sites/default/files/images/einladung_webinar_11.11.2026_0.pdf" target="_blank" rel="noopener">Quelle</a></li><li><time>30.10.2026</time> Die Stallergenes GmbH veranstaltete beim HNO-Kongress in Mannheim ein Firmensymposium zur passenden Allergen-Immuntherapie. <a href="https://www.fg-hno-aerzte.de/kongress/details/stallergenes" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Zeynep Graham</p><p class="muted">Marketing Director Germany &amp; Austria</p><p><a href="https://www.linkedin.com/in/zephan" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">zeynep.graham@stallergenesgreer.com</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 176 62489664</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-stallergenes">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> staloral für kinder</p>
+      <pre id="m-stallergenes">Guten Tag Zeynep Graham,
+
+mit der Erweiterung auf Kinder ab 5 Jahren bekommt Staloral vor der nächsten Pollensaison eine neue Zielgruppe: Kinderärzte und pädiatrische Allergologen. Die Zeit bis zum Saisonstart im Februar ist kurz. Wir planen Fachformate für genau solche Indikationserweiterungen, nach FSA- und AKG-Kodex. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-novocure">
+  <header class="k-kopf"><span class="k-nr">15</span><div><h3>Novocure</h3><p class="muted">Baar (CH), Deutschland: München · Medizintechnik, Onkologie</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 05.12.2026</p><p class="a-text">Optune Pax ist nach der CE-Kennzeichnung in Deutschland gestartet, berichtet am 05.12.</p><p class="warum">Neue Indikation Pankreaskarzinom, neue Zielgruppe Gastroenterologen und Onkologen in Deutschland.</p><a href="https://www.dailypolitical.com/2026/12/05/novocure-sees-positive-adjusted-ebitda-as-pancreatic-cancer-device-faces-launch-hurdles.html" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>04.12.2026</time> Für den 4. Dezember war ein Novocure-Satellitensymposium zu neuen Ansätzen bei Bauchspeicheldrüsenkrebs in Barcelona angekündigt. <a href="https://simposiottd.com/wp-content/uploads/2026/11/PROGRAMA-NOVOCURE.pdf" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Ulrike Fechtner</p><p class="muted">Head of Marketing Germany</p><p><a href="https://www.linkedin.com/in/ulrike-fechtner" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">ufechtner@novocure.com</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 177 6470838</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-novocure">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> optune pax in deutschland</p>
+      <pre id="m-novocure">Guten Tag Ulrike Fechtner,
+
+Optune Pax ist in Deutschland gestartet, und damit sprechen Sie beim Pankreaskarzinom eine neue Gruppe von Onkologen an. Bei einer Therapieform, die man anfassen und erklären muss, wirken Präsenzformate stärker als Webinare: kleine Fachrunden, Hands-on-Workshops, ein Symposium. Wir planen das nach Kodex, von München aus. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-msd_de">
+  <header class="k-kopf"><span class="k-nr">16</span><div><h3>MSD Sharp &amp; Dohme</h3><p class="muted">München · Pharma, Onkologie</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 02.11.2026</p><p class="a-text">EU-Zulassung von KEYTRUDA plus Enfortumab Vedotin für die perioperative Behandlung beim resezierbaren muskelinvasiven Blasenkarzinom.</p><p class="warum">Neue perioperative Indikation: Urologen werden zur Zielgruppe der Onkologie-Einheit.</p><a href="https://www.msd.de/news/eu-zulassung-fur-keytruda-pembrolizumab-enfortumab-vedotin-als-perioperatives-pd-1-inhibitor-adc-kombinationsregime-fur-patienten-mit-resezierbarem-muskelinvasivem-blasenkarzinom-mibc-unabhangig-von-d/" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>06.11.2026</time> MSD veranstaltete am 6. und 7. November das 9. Onkologie Forum hybrid in Frankfurt am Main. <a href="https://www.msdconnect.de/wp-content/uploads/sites/100/2026/04/Onkologie-Forum-2026-Prog-vorOrt.pdf" target="_blank" rel="noopener">Quelle</a></li><li><time>19.12.2026</time> Für das Münchner Symposium ist ein Industriesymposium von MSD zu Immuntherapie und ADCs beim Endometriumkarzinom vorgesehen. <a href="https://muenchner-symposium.de/industrie/industrie-symposien-msd/" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Dr. Verena Rickert</p><p class="muted">Marketing Director Oncology</p><p><a href="https://www.linkedin.com/in/dr-verena-rickert-5b6975a" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">verena.rickert@msd.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 173 9601549</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-msd_de">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> keytruda beim mibc</p>
+      <pre id="m-msd_de">Guten Tag Verena Rickert,
+
+mit der perioperativen Zulassung beim MIBC rücken Urologen näher an Ihre Onkologie heran, und die Behandlung beginnt vor der Operation. Das verlangt Formate, in denen Urologen und Onkologen gemeinsam am Tisch sitzen. Wir planen interdisziplinäre Fachrunden dieser Art nach FSA- und AKG-Kodex. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-nobel">
+  <header class="k-kopf"><span class="k-nr">17</span><div><h3>Nobel Biocare</h3><p class="muted">Kloten (CH), DACH: Stuttgart · Dentalimplantate</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 05.11.2026</p><p class="a-text">Nobel Biocare kündigt die europäische Markteinführung des Versah-Portfolios einschließlich Densah-Bohrern an, begleitet von praktischen Schulungen.</p><p class="warum">Ein Launch, der von Hands-on-Kursen lebt. In DACH braucht es dafür Formate über das Global Symposium in Miami hinaus.</p><a href="https://www.nobelbiocare.com/en-int/news/nobel-biocare-strengthens-its-european-regenerative-and-implant-portfolio-with-versah" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>19.10.2026</time> Am 19. und 20. Oktober fanden die Your Zurich Experience Days bei Nobel Biocare in Kloten statt, mit Produkt- und Fachgesprächen für Teilnehmende. <a href="https://web.cvent.com/event/5fcebcb5-172c-40f6-aa34-c838332f6b96/summary" target="_blank" rel="noopener">Quelle</a></li><li><time>26.11.2026</time> Nobel Biocare veranstaltete im Rahmen des 40. DGI-Kongresses einen Fachworkshop im Congress Center Hamburg. <a href="https://www.dginet.de/events/workshop-nobel-biocare-auf-dem-40-dgi-kongress" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Stefan Lieb</p><p class="muted">Regional Director DACH</p><p><a href="https://www.linkedin.com/in/stefan-lieb-88786aa9" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">stefan.lieb@nobelbiocare.com</span> <span class="muted">(geprüft)</span></p><p><span class="muted">Mobilnummer noch offen</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-nobel">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> versah in dach</p>
+      <pre id="m-nobel">Guten Tag Stefan Lieb,
+
+mit Versah und den Densah-Bohrern bringen Sie ein Portfolio nach Europa, das man in der Hand gehabt haben muss. Das Global Symposium ist in Miami, Ihre Implantologen in Deutschland, Österreich und der Schweiz brauchen etwas näher dran. Wir bauen Hands-on-Formate und Kundenevents mit Teams in München, Zürich und Wien. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-stada">
+  <header class="k-kopf"><span class="k-nr">18</span><div><h3>STADA Arzneimittel</h3><p class="muted">Bad Vilbel · Pharma, Specialty und Consumer Health</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 24.11.2026</p><p class="a-text">STADA erweitert das Specialty-Portfolio um Tafamidis-Weichkapseln gegen eine seltene erbliche Herzerkrankung, unter anderem in Deutschland.</p><p class="warum">Seltene Erkrankung, kleine Fachgruppe von Kardiologen: Wer sie erreicht, erreicht sie über Fachformate.</p><a href="https://www.stada.com/de/blog/posts/2026/november/stada-erweitert-sein-specialty-portfolio-fuer-seltene-erkrankungen-um-tafamidis-kapseln" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Dr. Martin Spatz</p><p class="muted">General Manager Austria &amp; Head of Specialty Business Germany</p><p><a href="https://www.linkedin.com/in/martin-spatz" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">martin.spatz@stada.com</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+43 691 4384969</span> <span class="muted">mobil, österreichische Vorwahl, passt zur Rolle General Manager Austria</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-stada">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> tafamidis und die kardiologen</p>
+      <pre id="m-stada">Guten Tag Martin Spatz,
+
+mit den Tafamidis-Kapseln geht STADA Specialty in eine kleine Fachgruppe: Kardiologen, die die ATTR-Amyloidose kennen und schon versorgen. Bei so wenigen Ärzten zählt jeder Kontakt, und der beste Kontakt ist meist eine Fachrunde mit Kollegen. Wir planen solche Formate nach FSA- und AKG-Kodex, in Deutschland und Österreich. Soll ich Ihnen drei kodexkonforme Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-scheurich">
+  <header class="k-kopf"><span class="k-nr">19</span><div><h3>Scheurich-Group</h3><p class="muted">Kleinheubach · Keramik, Pflanzgefäße</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 04.12.2026</p><p class="a-text">Die Scheurich-Group schafft eine neue Marketingleitung. Vera Nißl verantwortet seit 01.11. Marken-, Handels- und Digitalmarketing für Scheurich und Soendgen Keramik.</p><p class="warum">Neue Rolle, zwei Marken, IPM im Januar. Handelsmarketing lebt von Auftritten beim Händler und auf der Messe.</p><a href="https://ivg.org/2026/12/04/scheurich-group-schafft-neue-marketingleitung-vera-nissl-wird-director-marketing" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Vera Nißl</p><p class="muted">Director Marketing</p><p><a href="https://www.linkedin.com/in/vera-ni%C3%9Fl" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">vera.nissl@scheurich-group.de</span> <span class="muted">(Domain nimmt jede Adresse an, Zustellung nicht garantiert)</span></p><p><span class="muted">Mobilnummer noch offen</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-scheurich">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> ipm und zwei marken</p>
+      <pre id="m-scheurich">Guten Tag Vera Nißl,
+
+Glückwunsch zur neuen Rolle. Mit der IPM im Januar steht Ihr erster großer Auftritt gleich an, mit zwei Marken an einem Stand. Händler entscheiden dort oft nach dem Gespräch, nicht nach dem Katalog. Wir bauen Messeauftritte und Händlerformate, die genau diese Gespräche erzeugen. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+<article class="karte" id="k-hager">
+  <header class="k-kopf"><span class="k-nr">20</span><div><h3>Hager Group</h3><p class="muted">Blieskastel · Elektrotechnik</p></div></header>
+  <div class="k-raster">
+    <div class="k-links">
+      <div class="anlass"><p class="lbl">Anlass · 07.12.2026</p><p class="a-text">Kjell Stroem übernimmt ab 01.01.2027 die weltweite Leitung von Marketing und Vertrieb. Am 09.12. stellt Hager die Erweiterung des Schaltersystems vor.</p><p class="warum">Neue Führung, Markenneupositionierung 2026 und neue Produkte: Der deutsche Markt braucht Formate für Elektrohandwerk und Planer.</p><a href="https://www.mynewsdesk.com/de/hagergroup/pressreleases/kjell-stroem-uebernimmt-weltweite-leitung-von-marketing-und-vertrieb-bei-hager-3486075" target="_blank" rel="noopener">Quelle öffnen</a></div>
+      <div class="mini"><p class="lbl">Weitere Anlässe</p><ul><li><time>09.12.2026</time> Hager stellte die Erweiterung seines Schaltersystems um das Signature-Sortiment sowie neue vernetzte Bedienelemente vor. <a href="https://www.mynewsdesk.com/de/hager/pressreleases/die-neuheiten-im-hager-schaltersystem-fuer-volle-gestaltungsvielfalt-und-moderne-gebaeudeautomation-3486452" target="_blank" rel="noopener">Quelle</a></li><li><time>01.12.2026</time> Hager präsentierte den neuen Sammelschienen-Leitungsschutzschalter SALS zur Versorgung intelligenter Messsysteme. <a href="https://www.mynewsdesk.com/de/hager/pressreleases/neuer-sammelschienen-leitungsschutzschalter-von-hager-vereinfachte-loesung-zur-spannungsversorgung-intelligenter-messsysteme-3475074" target="_blank" rel="noopener">Quelle</a></li></ul></div>
+      <div class="mini"><p class="lbl">Ansprechperson</p><p class="name">Stefan Frevel</p><p class="muted">Geschäftsführer Marketing und Vertrieb Deutschland</p><p><a href="https://www.linkedin.com/in/stefan-frevel-64448865" target="_blank" rel="noopener">LinkedIn-Profil</a></p><p><span class="mail">stefan.frevel@hager.de</span> <span class="muted">(geprüft)</span></p><p><span class="mail">+49 175 2013014</span> <span class="muted">mobil</span></p></div>
+    </div>
+    <div class="nachricht">
+      <div class="n-kopf"><p class="lbl">Fertige Nachricht · E-Mail oder LinkedIn</p><button type="button" class="kopie" data-ziel="m-hager">Text kopieren</button></div>
+      <p class="betreff"><span>Betreff</span> neues schaltersystem</p>
+      <pre id="m-hager">Guten Tag Stefan Frevel,
+
+mit der Erweiterung des Schaltersystems und der neuen Leitung von Marketing und Vertrieb ab Januar kommt bei Hager einiges zusammen. Elektrohandwerker und Planer lernen neue Produkte am liebsten im Gespräch mit Kollegen kennen, auf einer Roadshow oder einem Partnerabend. Wir planen solche Touren durch Deutschland, mit Teams in Frankfurt, Köln und München. Soll ich Ihnen drei Formatideen dafür auf einer Seite schicken?
+
+Beste Grüße
+Patrick Friess
+Head of Business Development
+time change · Events mit messbarer Wirkung</pre>
+    </div>
+  </div>
+</article>
+  </div>
+</div></section>
+
+<section class="sec sand"><div class="inner">
+  <p class="lbl">Umsetzung</p>
+  <h2>So arbeitest du die Liste ab</h2>
+  <div class="schritte">
+    <article><p class="lbl">Diese Woche</p><h3>Vernetzen und schreiben</h3><p>Auf LinkedIn ohne Notiz vernetzen. Nach der Annahme die fertige Nachricht von der Karte schicken, oder direkt als E-Mail. Drei Firmen am Tag reichen, oben anfangen. Pharma zuerst, dort ist das Zeitfenster am kürzesten.</p></article>
+    <article><p class="lbl">Bei Antwort</p><h3>Binnen 15 Minuten anrufen</h3><p>Nicht zurückschreiben, anrufen. Die Mobilnummer steht auf der Karte. Ziel ist ein Termin, in dem du die drei Formatideen vorstellst.</p></article>
+    <article><p class="lbl">Nach einer Woche</p><h3>Einmal nachfassen</h3><p>Ohne Antwort einmal kurz fragen, ob für das Format schon eine Agentur gesetzt ist. Danach liegen lassen und beim nächsten Anlass wiederkommen.</p></article>
+  </div>
+  <div class="schluss">
+    <div class="aus"><p class="lbl">Bewusst nicht dabei</p><p>Eventagenturen und eure eigenen Referenzkunden, etwa Merck und Eppendorf. Anlässe älter als 60 Tage, auch wenn das Event noch kommt: KARL MAYER (90 Jahre, Meldung vom September), MEIKO (100 Jahre, Meldung vom Oktober), Novartis (Büro in München, Eröffnung im September). Konzerntöchter sind drin, weil bei Launches die Landesgesellschaft entscheidet. Lieber 20 belastbare Anlässe als mit schwachen aufgefüllt.</p></div>
+    <div class="cta"><img src="data:image/webp;base64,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" alt="Florian Lapiz"><div><h3>Diese Liste jede Woche, bis zum Termin</h3><p>Jede Woche gibt es neue Zulassungen, Jubiläen und Marketingwechsel. Wie das System sie für time change findet, anspricht, nachfasst und dir die Erstgespräche übergibt, zeige ich dir in 20 Minuten.</p><a class="btn" href="https://florianlapiz.de/diagnose" target="_blank" rel="noopener">Termin wählen</a></div></div>
+  </div>
+</div></section>
+<footer class="fuss"><div class="inner">Florian Lapiz · FL Digital · florianlapiz.de · Alle Anlässe mit Quelle, geprüft am 15.12.2026 · Kontaktdaten aus geprüften Quellen, vor dem Anruf einmal gegen LinkedIn halten</div></footer>
+
+<script>
+document.querySelectorAll('.kopie').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var el = document.getElementById(b.dataset.ziel);
+    var fertig = function () { b.textContent = 'Kopiert'; b.classList.add('ok'); setTimeout(function () { b.textContent = 'Text kopieren'; b.classList.remove('ok'); }, 1800); };
+    var markieren = function () { var r = document.createRange(); r.selectNodeContents(el); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Markiert, jetzt kopieren'; };
+    try { navigator.clipboard.writeText(el.textContent).then(fertig, markieren); } catch (e) { markieren(); }
+  });
+});
+</script>
